@@ -1,26 +1,21 @@
 # Jessie
 Rarity: Super Rare | Class: Controller
-Total assets: 36
+Total assets: 26
 
 
-## Brawlers (7)
-  - Jessie x Rico Jurassic Meme
+## Brawlers (6)
   - Jessie@4x
   - _0031_jessie_shining_mecha_jessie_001
   - _0032_jessie_mecha_jessie_001
   - _0033_jessie_bubblegum_mecha_jessie_001
   - jessie_jessie_jessie_001
-  - jessie_skadi_jessie_238
+  - jessie_xmas
 
-## Pins (6)
-  - _0019_jessie_sandy_jessie_happy_274
-  - jessie_knight_dark_pin
-  - jessie_reddragon_pin
-  - jessie_sb_pin
-  - jessie_skadi_pin
+## Pins (2)
+  - jessie_delivery_elf_jessie_happy_325
   - jessie_ts_pin
 
-## Emojis (13)
+## Emojis (14)
   - emoji_jessie_clash
   - emoji_jessie_mecha
   - emoji_jessie_mecha_angry
@@ -31,18 +26,12 @@ Total assets: 36
   - emoji_jessie_mecha_sad
   - emoji_jessie_mecha_special
   - emoji_jessie_mecha_special_orange
-    ... +3 more
+    ... +4 more
 
-## Sprays (2)
-  - jessie_spray_ragnarok
+## Sprays (1)
   - spray_jessie_mecha
 
-## UI (8)
+## UI (3)
   - player_icon_jessie_catburglar
-  - player_icon_jessie_dragonknight
   - player_icon_jessie_mecha
   - player_icon_jessie_scstore
-  - player_icon_jessie_shadowknight
-  - profile_icon_jessie_classic
-  - profile_icon_jessie_ragnarok
-  - profile_icon_jessie_tanuki

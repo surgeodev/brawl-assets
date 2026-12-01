@@ -1,6 +1,6 @@
 # Meg
 Rarity: Legendary | Class: Tank
-Total assets: 31
+Total assets: 28
 
 
 ## Brawlers (6)
@@ -11,10 +11,8 @@ Total assets: 31
   - _0017_megabossstdg_default_001
   - meg_nano
 
-## Pins (10)
+## Pins (8)
   - _0001_pam_egg_pam_002
-  - bea_mega_bettle_pin
-  - classic_box_mega_pin
   - meg_default_happy_092
   - meg_default_happy_092 2
   - meg_default_happy_092 3
@@ -36,11 +34,10 @@ Total assets: 31
 ## Backgrounds (1)
   - map_select_mega_boss_bg
 
-## UI (7)
+## UI (6)
   - buddy_icon_meg_bling@4x
   - buddy_icon_meg_gadget@4x
   - buddy_icon_meg_hypercharge@4x
   - buddy_icon_meg_star_power@4x
   - icon_item_meg_2
   - icon_megaboss_big
-  - profile_icon_bea_mega_bettle

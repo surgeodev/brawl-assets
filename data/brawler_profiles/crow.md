@@ -1,6 +1,6 @@
 # Crow
 Rarity: Legendary | Class: Assassin
-Total assets: 61
+Total assets: 46
 
 
 ## Brawlers (10)
@@ -18,18 +18,18 @@ Total assets: 61
 ## Portraits (1)
   - portrait_brawler_crow_propass
 
-## Pins (23)
-  - _0029_crow_moon_guardian_crow_happy_504
+## Pins (13)
   - crow_dragon_crow_happy_243
   - crow_dragon_crow_vii_happy_1058
   - crow_dragonforged_crow_happy_490
   - crow_dragonkin_crow_happy_490
   - crow_ghost_dragon_crow_happy_490
-  - crow_lunar_pin
-  - crow_mecha_angry_pin
-  - crow_mecha_clap_pin
-  - crow_mecha_gg_pin
-    ... +13 more
+  - crowbuddy_default_happy_097
+  - crowbuddy_default_happy_097
+  - crowbuddy_default_happy_097
+  - crowbuddy_default_happy_097
+  - crowbuddy_default_sad_006
+    ... +3 more
 
 ## Emojis (18)
   - emoji_crow_brawloween
@@ -44,15 +44,10 @@ Total assets: 61
   - emoji_crow_propass_clap
     ... +8 more
 
-## Sprays (3)
-  - crow_spray_mecha
-  - crow_spray_moon
+## Sprays (1)
   - spray_crow_propass
 
-## UI (6)
+## UI (3)
   - player_icon_brawloween25_scarecrow
   - player_icon_crow_brawloween25
-  - player_icon_crow_festival
   - player_icon_crow_propass
-  - profile_icon_crow_crowbone
-  - profile_icon_crow_mecha

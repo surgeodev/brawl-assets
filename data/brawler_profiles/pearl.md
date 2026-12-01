@@ -1,16 +1,10 @@
 # Pearl
 Rarity: Epic | Class: Damage Dealer
-Total assets: 10
+Total assets: 6
 
 
-## Brawlers (3)
+## Brawlers (1)
   - Pearl@4x
-  - pearl_true_gold_pearl_001
-  - pearl_true_silver_pearl_001
-
-## Pins (2)
-  - _0006_pearl_dark_keep_pearl_happy_372
-  - pearl_medieval_pin
 
 ## Emojis (1)
   - emoji_pearl_lunar

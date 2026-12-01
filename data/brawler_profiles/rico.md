@@ -1,28 +1,19 @@
 # Rico
 Rarity: Super Rare | Class: Damage Dealer
-Total assets: 360
+Total assets: 322
 
 
-## Brawlers (6)
+## Brawlers (5)
   - Rico@4x
   - _0006_rico_ghost_diver_rico_001
   - rico_breakup_rico_001
   - rico_heartbroken_rico_004
-  - rico_hypercharge
   - rico_revenge_rico_001
 
-## Pins (21)
+## Pins (3)
   - _0000_rico_egg_rico_002
-  - _0004_rico_redjacket_rico_happy_296
   - rico_aprilfools_pin
-  - rico_chicken_pin
-  - rico_guard_rico_pin
-  - rico_hypercharge_pin
-  - rico_popcorn_rico_pin
-  - rico_reloaded_pin
-  - rico_ricochet_pin
-  - rico_sovereign_angry_pin
-    ... +11 more
+  - rico_team_pin
 
 ## Emojis (4)
   - emoji_rico_brawlentine
@@ -30,13 +21,11 @@ Total assets: 360
   - emoji_rico_brawlentine_chromared
   - emoji_rico_brawloween
 
-## Sprays (4)
-  - rico_spray_hypercharge
-  - rico_spray_sovereign
+## Sprays (2)
   - spray_rico_brawloween
   - spray_ricoegg
 
-## UI (324)
+## UI (307)
   - buddy_icon_rico_bling@4x
   - buddy_icon_rico_gadget@4x
   - buddy_icon_rico_hypercharge@4x
@@ -44,10 +33,10 @@ Total assets: 360
   - icon_item_rico_2
   - player icon_bea_starrgirl
   - player icon_deku_mha
-  - player_icon_PFP3_sb
   - player_icon_adidas_cap
   - player_icon_adidas_smokebomb
-    ... +314 more
+  - player_icon_angel_star
+    ... +297 more
 
 ## Logos (1)
   - player_icon_starrpark_logo

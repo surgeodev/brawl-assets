@@ -1,30 +1,24 @@
 # Dynamike
 Rarity: Super Rare | Class: Artillery
-Total assets: 39
+Total assets: 27
 
 
-## Brawlers (5)
+## Brawlers (4)
   - Dynamike@4x
   - _0034_dynamike_firecracker_wizard_mike_001
-  - dynamike_dynasty_mike_1030
   - dynamike_romantic_dynamike_001
   - dynamike_sugar_bomb_mike_001
 
 ## Portraits (1)
   - portrait_brawler_dynamike_propass
 
-## Pins (12)
-  - _0025_dynamike_decaying_dynamike_happy_114
+## Pins (6)
   - _0027_dynamike_possessed_dynamike_happy_476
   - _0028_dynamike_occulist_dynamike_i_happy_230
   - _0029_dynamike_haunted_dynamike_i_happy_548
   - _0030_dynamike_ghoulish_dynamike_happy_476
   - _0031_dynamike_ghastly_dynamike_happy_476
-  - dynamike_boomer_pin
-  - dynamike_classic_pin
-  - dynamike_coach_mike_pin
-  - dynamike_dynasty_pin
-    ... +2 more
+  - dynamike_xmas_blue_pin
 
 ## Emojis (11)
   - emoji_dynamike_propass
@@ -39,16 +33,11 @@ Total assets: 39
   - emoji_dynamike_propass_special_red
     ... +1 more
 
-## Sprays (3)
-  - dynamike_spray_moldy
+## Sprays (2)
   - spray_dynamike_moldy
   - spray_propass_dynamike
 
-## UI (7)
+## UI (3)
   - player_icon_dynamike_classic
   - player_icon_dynamike_moldy
   - player_icon_dynamike_propass
-  - profile_icon_dynamike_classic
-  - profile_icon_dynamike_coach_mike
-  - profile_icon_dynamike_psg_mike
-  - profile_icon_dynamike_sands

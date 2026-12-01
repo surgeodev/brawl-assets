@@ -1,28 +1,26 @@
 # Surge
 Rarity: Legendary | Class: Damage Dealer
-Total assets: 50
+Total assets: 34
 
 
-## Brawlers (6)
+## Brawlers (4)
   - Surge@4x
   - _0001_surge_secret_surgevice_001
-  - surge_scarlet_paladin_surge_1168
   - surge_strikers
   - surge_surge_lightyear_001
-  - surge_surgenie_306
 
-## Pins (20)
-  - _0001_surge_villainous_skeletal_surge_happyloop_378
-  - _0002_surge_skeletal_surge_happyloop_378
-  - _0003_surge_anti-hero_skeletal_surge_happyloop_378
-  - surge_evilking_green_pin
-  - surge_evilking_pin
-  - surge_evilking_red_pin
-  - surge_hypercharge_pin
+## Pins (11)
   - surge_kong_pin
-  - surge_scarlet_paladin_pin
   - surge_scorekeeper_surge_happy_423
-    ... +10 more
+  - surge_ts_angry_pin
+  - surge_ts_clap_pin
+  - surge_ts_gg_pin
+  - surge_ts_happy_pin
+  - surge_ts_phew_pin
+  - surge_ts_pin
+  - surge_ts_sad_pin
+  - surge_ts_special_pin
+    ... +1 more
 
 ## Emojis (10)
   - emoji_surge_diy
@@ -36,19 +34,15 @@ Total assets: 50
   - emoji_surge_lunar_special
   - emoji_surge_lunar_thanks
 
-## Sprays (2)
+## Sprays (1)
   - spray_surge_lunar
-  - surge_spray_hypercharge
 
-## UI (12)
+## UI (8)
   - buddy_icon_surge_bling@4x
   - buddy_icon_surge_gadget@4x
   - buddy_icon_surge_hypercharge@4x
   - buddy_icon_surge_star_power@4x
-  - icon_ulti_hypercharge_surge
   - player icon_surge_strikers
   - player_icon_surge_lunar
   - player_icon_surge_scarlet_paladin
-  - player_icon_surge_villainous_skeletal
   - player_icon_ts_surge
-    ... +2 more

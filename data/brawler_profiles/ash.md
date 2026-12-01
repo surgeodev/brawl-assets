@@ -1,20 +1,18 @@
 # Ash
 Rarity: Epic | Class: Tank
-Total assets: 25
+Total assets: 18
 
 
-## Brawlers (7)
+## Brawlers (6)
   - Ash@4x
   - _0038_ash_shinobi_ash_001
   - _0039_ash_sandcastle_ash_001
   - adidas_highfive
   - ash_adidas
-  - ash_be_less_ash_001
   - ash_hypercharge
 
-## Pins (6)
+## Pins (5)
   - ash_adidas_ash_happy_1123
-  - ash_be_less_ash_pin
   - ash_hypercharge_pin
   - ash_p.e.k.k.a.s.h_happy_278
   - ash_pekka_pin
@@ -28,11 +26,6 @@ Total assets: 25
   - spray_smash
   - spray_university26_trashcan
 
-## UI (7)
-  - icon_citysmash_city_blue
-  - icon_citysmash_city_red
+## UI (2)
   - icon_game_mode_shadow_smash
-  - icon_krusty_kash
-  - icon_krusty_kash_pile
-  - icon_sb_cash_pile_big
   - icon_shadow_smash_counter

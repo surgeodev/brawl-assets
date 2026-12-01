@@ -1,17 +1,14 @@
 # 8-Bit
 Rarity: Super Rare | Class: Damage Dealer
-Total assets: 19
+Total assets: 14
 
 
-## Brawlers (3)
-  - 8-bit_piano_8-bit_432
+## Brawlers (2)
   - 8Bit@4x
   - 8bit_sandsoftime
 
-## Pins (4)
+## Pins (2)
   - 8-bit_canopic_8-bit_happy_543
-  - 8bit_hypercharge_pin
-  - 8bit_piano_pin
   - _0046_8-bit_ascended_8bit_happy_646
 
 ## Emojis (3)
@@ -19,15 +16,13 @@ Total assets: 19
   - emoji_8bit_sandsoftime
   - emoji_feudaljapan_8bitsushi
 
-## Sprays (2)
-  - 8bit_spray_hypercharge
+## Sprays (1)
   - spray_8bit_sandsoftime
 
-## UI (7)
+## UI (6)
   - buddy_icon_8bit_bling@4x
   - buddy_icon_8bit_gadget@4x
   - buddy_icon_8bit_hypercharge@4x
   - buddy_icon_8bit_star_power@4x
   - player_icon_8bit_angeldemon
   - player_icon_8bit_sandsoftime
-  - profile_icon_8bit_piano

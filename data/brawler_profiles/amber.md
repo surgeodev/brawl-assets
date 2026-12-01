@@ -1,35 +1,27 @@
 # Amber
 Rarity: Legendary | Class: Controller
-Total assets: 35
+Total assets: 21
 
 
 ## Brawlers (2)
   - Amber@4x
   - amber
 
-## Pins (14)
+## Pins (4)
   - _0043_amber_knight_amber_happy_324
   - amber_default_happy_384
-  - amber_frost_queen_angry_pin
-  - amber_frost_queen_clap_pin
-  - amber_frost_queen_gg_pin
-  - amber_frost_queen_happy_pin
-  - amber_frost_queen_phew_pin
-  - amber_frost_queen_pin
-  - amber_frost_queen_sad_pin
-  - amber_frost_queen_special_pin
-    ... +4 more
+  - amber_starr_patrol_amber_happy_402
+  - amber_void_amber_happy_402
 
 ## Emojis (3)
   - emoji_amber_fantasy
   - emoji_amber_overcharge
   - emoji_amber_starr
 
-## Sprays (2)
-  - spray_amber_frost_queen
+## Sprays (1)
   - spray_overcharge_amber
 
-## UI (14)
+## UI (11)
   - amber_starr
   - buddy_icon_amber_bling
   - buddy_icon_amber_gadget
@@ -37,7 +29,7 @@ Total assets: 35
   - buddy_icon_amber_star_power
   - icon_item_amber_1
   - player_icon_amber_fantasy
-  - player_icon_amber_scmake
   - player_icon_amber_starrgirl
   - player_icon_anime_amber
-    ... +4 more
+  - starpower_amber_1
+    ... +1 more

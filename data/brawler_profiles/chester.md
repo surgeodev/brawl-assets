@@ -1,18 +1,15 @@
 # Chester
 Rarity: Legendary | Class: Damage Dealer
-Total assets: 16
+Total assets: 17
 
 
-## Brawlers (4)
+## Brawlers (3)
   - CHESTER’S
   - Chester@4x
-  - Disaster Chester Meme
-  - chester_loki_chester_282
+  - jesterbuddy_chester's_bling_buffie_001
 
-## Pins (5)
-  - _0033_chester_moon_guardian_chester_happy_266
+## Pins (3)
   - chester_hypercharge_pin
-  - chester_loki_pin
   - chester_uno_chester_happy_186
   - chester_uno_pin
 
@@ -22,9 +19,13 @@ Total assets: 16
 ## Sprays (1)
   - spray_hypercharge_chester@2x
 
-## UI (5)
+## UI (9)
   - _0028_chester_prankster_chester_001
-  - player_icon_chester_festival
+  - buddy_icon_chester_gadget
+  - buddy_icon_chester_hypercharge
+  - buddy_icon_chester_skin_bling
+  - buddy_icon_chester_star_power (2)
+  - icon_item_chester_1
+  - icon_sp_chester_2
   - player_icon_chester_university
   - player_icon_chester_uno
-  - profile_icon_chester_ragnarok

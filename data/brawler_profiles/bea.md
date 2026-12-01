@@ -3,13 +3,17 @@ Rarity: Epic | Class: Marksman
 Total assets: 14
 
 
-## Brawlers (3)
+## Brawlers (8)
   - Bea@4x
   - CATCH  A BEAR
-  - bea_bea_byte_470
+  - UP70_beat_day_brawlidays2026
+  - UP70_beat_night_brawlidays2026
+  - beamerbuddy_default_002
+  - beamerbuddy_default_003
+  - beamerbuddy_default_004
+  - teddy_bear_magical
 
-## Pins (3)
-  - bea_byte_pin
+## Pins (2)
   - bea_hypercharge_pin
   - bea_starr_patrol_bea_happy_215
 
@@ -20,11 +24,5 @@ Total assets: 14
 ## Sprays (1)
   - spray_hypercharge_bea@2x
 
-## Backgrounds (1)
-  - banner_RMG_Sickbeats
-
-## UI (4)
+## UI (1)
   - bea_starr
-  - icon_modifier_beats
-  - icon_modifier_beats
-  - profile_icon_bea_gold_neko

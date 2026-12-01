@@ -1,9 +1,9 @@
 # Bolt
 Rarity: Epic | Class: Tank
-Total assets: 52
+Total assets: 55
 
 
-## Brawlers (11)
+## Brawlers (13)
   - bolt
   - bolt_gd1
   - bolt_gd2
@@ -13,8 +13,8 @@ Total assets: 52
   - bolt_sp2
   - bolt_special
   - bolt_thanks
-  - box_bolt
-    ... +1 more
+  - bolt_xmas
+    ... +3 more
 
 ## Portraits (1)
   - BS_Portrait_BOLT_Export_V2
@@ -32,7 +32,7 @@ Total assets: 52
   - bolt_happy
     ... +2 more
 
-## Emojis (12)
+## Emojis (13)
   - emoji_bolt
   - emoji_bolt_angry
   - emoji_bolt_clap
@@ -43,7 +43,7 @@ Total assets: 52
   - emoji_bolt_phew
   - emoji_bolt_sad
   - emoji_bolt_special
-    ... +2 more
+    ... +3 more
 
 ## Sprays (5)
   - spray_bolt_1

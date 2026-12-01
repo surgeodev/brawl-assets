@@ -1,20 +1,19 @@
 # Sprout
 Rarity: Mythic | Class: Artillery
-Total assets: 32
+Total assets: 30
 
 
-## Brawlers (11)
+## Brawlers (10)
   - sprout_base
   - sprout_corrupted_sprout_001
   - sprout_default_001
-  - sprout_hypercharge
   - sprout_hypercharge
   - sprout_phew
   - sprout_special
   - sprout_thanks
   - sprout_true_gold_sprout_001
   - sprout_true_silver_sprout_001
-    ... +1 more
+  - sprout_windstock
 
 ## Portraits (1)
   - sprout_portrait_new
@@ -41,6 +40,5 @@ Total assets: 32
   - emoji_sprout_thanks
     ... +1 more
 
-## UI (2)
+## UI (1)
   - player_icon_sprout_windstock
-  - profile_icon_sprout_aquamarine

@@ -1,10 +1,9 @@
 # Carl
 Rarity: Super Rare | Class: Damage Dealer
-Total assets: 27
+Total assets: 26
 
 
-## Brawlers (7)
-  - Carl Glasses Meme
+## Brawlers (6)
   - Carl@4x
   - Carl_darktide
   - _0029_carl_crazy_clown_carl_001

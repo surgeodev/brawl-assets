@@ -1,26 +1,21 @@
 # Barley
 Rarity: Rare | Class: Artillery
-Total assets: 12
+Total assets: 9
 
 
 ## Brawlers (3)
   - Barley@4x
   - _0032_barley_eldritch_professor_barley_001
-  - barley_hypercharge
+  - barley_miami
 
-## Pins (2)
-  - barley_buccaneer_pin
-  - barley_hypercharge_pin
-
-## Emojis (2)
+## Emojis (3)
+  - emoji_barley_miami
   - emoji_barley_university
   - emoji_barley_wizard
 
-## Sprays (1)
-  - barley_spray_hypercharge
+## Backgrounds (1)
+  - barley_miamivice_render_nobg_2dfx
 
-## UI (4)
-  - player_icon_barley_hypercharge
+## UI (2)
   - player_icon_barley_sway
   - player_icon_barley_university
-  - profile_icon_barley_buccaneer

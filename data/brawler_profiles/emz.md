@@ -1,36 +1,28 @@
 # Emz
 Rarity: Epic | Class: Controller
-Total assets: 22
+Total assets: 18
 
 
-## Brawlers (6)
+## Brawlers (7)
   - EMZ@4x
   - _0021_emz_techwear_emz_002
   - _0022_emz_streetwear_emz_002
   - _0023_emz_hypebeast_emz_002
   - emz_demon_emz_002
-  - emz_hypercharge
+  - emz_miami
+  - emz_miami_golden
 
-## Pins (5)
-  - emz_demon_emz_pin
-  - emz_hypercharge_pin
-  - emz_medusa_pin
-  - emz_ruby_medusa_pin
-  - emz_sapphire_medusa_pin
+## Pins (2)
+  - emz_city_days_emz_happy_412
+  - emz_city_nights_emz_happy_412
 
-## Emojis (7)
+## Emojis (9)
   - emoji_emz_buffy_bling
   - emoji_emz_buffy_gadget
   - emoji_emz_buffy_hc
   - emoji_emz_buffy_star
+  - emoji_emz_miami
+  - emoji_emz_miami_golden
   - emoji_emz_street
   - emoji_emz_street_bling
   - emoji_emz_street_green
-
-## Sprays (1)
-  - emz_spray_hypercharge
-
-## UI (3)
-  - emz_button_hypercharge
-  - profile_icon_emz_dj_3mz
-  - profile_icon_emz_medusa

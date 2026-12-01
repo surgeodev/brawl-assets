@@ -5,16 +5,16 @@ Total assets: 9
 
 ## Brawlers (2)
   - Pam@4x
-  - Stonks Pam Meme
+  - pam_xmas
 
-## Pins (3)
-  - _0007_pam_putrid_pam_happy_198
+## Pins (2)
   - pam_aprilfools_pin
-  - pam_zombie_pin
+  - pam_brawlidays_pam_happy_303
 
-## Emojis (2)
+## Emojis (3)
   - emoji_pam_overcharge
   - emoji_pam_summer
+  - emoji_pam_xmas
 
 ## Sprays (1)
   - spray_overcharge_pam

@@ -1,6 +1,6 @@
 # Stu
 Rarity: Epic | Class: Assassin
-Total assets: 13
+Total assets: 11
 
 
 ## Brawlers (6)
@@ -11,15 +11,11 @@ Total assets: 13
   - stu_steampunk_stu_001
   - stu_woodriver_stu_001
 
-## Pins (2)
+## Pins (1)
   - stu_goodrandoms_pin
-  - stu_hypercharge_pin
 
 ## Emojis (4)
   - emoji_stu_steampunk
   - emoji_stu_steampunk_chroma1
   - emoji_stu_steampunk_chroma2
   - emoji_stu_street
-
-## Sprays (1)
-  - stu_spray_hypercharge

@@ -1,36 +1,23 @@
 # Lily
 Rarity: Mythic | Class: Assassin
-Total assets: 45
+Total assets: 24
 
 
-## Brawlers (11)
-  - Lily-Lose
-  - Lily-Win
+## Brawlers (7)
   - Lily@4x
   - lily
   - lily_angel_lily_001
-  - lily_gadget_01
-  - lily_gadget_02
   - lily_make
   - lily_sandsoftime
   - lily_sandsoftime_chroma_brown
-    ... +1 more
+  - lily_sandsoftime_chroma_white
 
-## Portraits (1)
-  - lily_portrait
-
-## Pins (16)
+## Pins (5)
   - _0010_lily_knight_lily_happy_364
-  - lily_GG_pin
-  - lily_angel_lily_pin
-  - lily_angry_pin
-  - lily_clap_pin
-  - lily_cry_pin
-  - lily_facepalm_pin
-  - lily_happy_pin
   - lily_night_sands_lily_happy_631
-  - lily_phew_pin
-    ... +6 more
+  - lily_sandstalker_lily_happy_631
+  - lily_sandwalker_lily_happy_631
+  - lily_twilight_queen_lily_happy_728
 
 ## Emojis (6)
   - emoji_lily_fantasy
@@ -48,10 +35,6 @@ Total assets: 45
 ## Backgrounds (1)
   - lily_angel_render_nobg_2dfx
 
-## UI (6)
-  - lily_starpower_01
-  - lily_starpower_02
-  - player_icon_lily_angelsdemons
+## UI (2)
   - player_icon_lily_fantasy
   - player_icon_lily_sandsoftime
-  - profile_icon_lily

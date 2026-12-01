@@ -1,9 +1,9 @@
 # R-T
 Rarity: Mythic | Class: Damage Dealer
-Total assets: 140
+Total assets: 123
 
 
-## Brawlers (37)
+## Brawlers (35)
   - BS_LS_Glowbert
   - FORTUNE-COOKIE_0000_Layer-2
   - FORTUNE-COOKIE_0001_Layer-3
@@ -14,13 +14,18 @@ Total assets: 140
   - _0007_r-t_gargoyle_r-t_001
   - _0041_artillerydudeturret_default_001
   - artillerydudeturret_003
-    ... +27 more
+    ... +25 more
 
-## Portraits (2)
+## Portraits (7)
   - BS_Portrait_GLOWBERT_Export_V1
+  - BS_Portrait_Rey
+  - BS_Portrait_Ruby
   - BS_Portrait_STELLA 2
+  - BS_Portrait_THUNDER-FROGS_Export_V1
+  - BS_Portrait_THUNDER-FROGS_FULL_V1
+  - BS_Portrait_THUNDER-FROGS_FULL_V1-clean
 
-## Pins (20)
+## Pins (16)
   - _0008_meg_martyr_meg_happy_432
   - _0039_bo_king_starrthur_bo_happy_702
   - glowbert_bertglow_happy_355
@@ -29,11 +34,11 @@ Total assets: 140
   - glowbert_true_gold_glowbert_happy_487
   - glowbert_true_silver_glowbert_happy_487
   - meg_mega_earth_mecha_meg_happy_1418
-  - mutation_heart_pin
-  - pin_fame_earth
-    ... +10 more
+  - undertakerbuddy_default_happy_296
+  - undertakerbuddy_default_happy_296
+    ... +6 more
 
-## Emojis (40)
+## Emojis (42)
   - emoji_box_glowbert
   - emoji_bp_strangerthings
   - emoji_bp_strangerthings (2)
@@ -44,33 +49,31 @@ Total assets: 140
   - emoji_bp_strangerthings_phew
   - emoji_bp_strangerthings_sad
   - emoji_bp_strangerthings_special
-    ... +30 more
+    ... +32 more
 
-## Sprays (14)
-  - rt_spray_poseidon
-  - spray_bp_starrtoons_2
+## Sprays (10)
   - spray_brawlentine_handheart
   - spray_esports_68_1
   - spray_esports_68_2
-  - spray_esports_greek
-  - spray_esports_sandsoftime
   - spray_esports_trophygem
   - spray_glowbert1
   - spray_glowbert2
-    ... +4 more
+  - spray_glowbert3
+  - spray_glowbert_bertglow
+  - spray_overcharge_rt
+  - spray_rt_brawloween
 
 ## Backgrounds (1)
   - bg_glowbert
 
-## UI (23)
+## UI (10)
   - Skin-icons_0000_Vector-Smart-Object
   - Skin-icons_0001_Vector-Smart-Object
   - back_other_player_trail_run
   - back_you_player_trail_run
-  - banner_trophy_escape
+  - heart_gem_magical
   - icon_achievements_sort
-  - icon_class_artillery
-  - icon_class_support
   - icon_insert
-  - icon_modifier_timedeto
-    ... +13 more
+  - icon_skin_category_strangerthings
+  - starrpower1_glowbert
+  - starrpower2_glowbert

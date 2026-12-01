@@ -1,21 +1,17 @@
 # Gus
 Rarity: Super Rare | Class: Support
-Total assets: 21
+Total assets: 17
 
 
-## Brawlers (5)
+## Brawlers (4)
   - Gus@4x
   - _0034_gus_will_gus_001
   - gus
-  - gus_balloon_sally_1510
   - gus_mha
 
-## Pins (5)
-  - _0021_gus_gruesome_gus_happy_334
+## Pins (2)
   - _0022_gus_grim_gus_happy_1564
-  - gus_balloon_sally_pin
   - gus_tomura_shigaraki:_gus_happy_429
-  - gus_zombie_pin
 
 ## Emojis (4)
   - emoji_gus_demon

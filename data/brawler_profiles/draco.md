@@ -1,49 +1,26 @@
 # Draco
 Rarity: Legendary | Class: Tank
-Total assets: 41
+Total assets: 12
 
 
-## Brawlers (6)
-  - Draco-lose
+## Brawlers (3)
   - Draco@4x
   - _0037_draco_eddie_draco_001
-  - draco_dark_knight_draco_368
-  - draco_gadget_01
-  - draco_gadget_02
+  - draco_xmas
 
-## Portraits (1)
-  - draco_portrait
+## Pins (3)
+  - draco_candy_nutcracker_draco_happy_333
+  - draco_nutcracker_draco_happy_470
+  - draco_royal_nutcracker_draco_happy_470
 
-## Pins (20)
-  - _0027_draco_dread_knight_draco_happy_458
-  - draco_angry_pin
-  - draco_clap_pin
-  - draco_darkonceupon_angry_pin
-  - draco_darkonceupon_clap_pin
-  - draco_darkonceupon_gg_pin
-  - draco_darkonceupon_happy_pin
-  - draco_darkonceupon_phew_pin
-  - draco_darkonceupon_pin
-  - draco_darkonceupon_sad_pin
-    ... +10 more
-
-## Emojis (2)
+## Emojis (3)
   - emoji_draco_overcharge
   - emoji_draco_st
+  - emoji_draco_xmas
 
-## Sprays (4)
-  - draco_spray_darkonce
-  - spray_draco
+## Sprays (2)
   - spray_draco_stranger
   - spray_overcharge_draco
 
-## Backgrounds (1)
-  - background_draco
-
-## UI (6)
-  - draco_starpower_01
-  - draco_starpower_02
-  - player_icon_draco
-  - player_icon_draco_special
+## UI (1)
   - player_icon_draco_st
-  - player_icon_dracoredknight

@@ -1,22 +1,20 @@
 # Bonnie
 Rarity: Epic | Class: Marksman
-Total assets: 21
+Total assets: 18
 
 
-## Brawlers (6)
-  - Bonnie Puking Rainbows Meme
+## Brawlers (5)
   - Bonnie@4x
   - bonnie_fairy
   - bonnie_fairy_chroma_dark
   - bonnie_fairy_chroma_light
   - bonnie_reindeer_bonnie_001
 
-## Pins (6)
+## Pins (5)
   - _0037_bonnie_icarus_bonnie_happy_512
   - bonnie_bright_faerie_bonnie_happy_371
   - bonnie_dark_faerie_bonnie_happy_371
   - bonnie_faerie_bonnie_happy_371
-  - bonnie_tentacle_pin
   - bonnie_xmas_pin
 
 ## Emojis (5)
@@ -29,7 +27,6 @@ Total assets: 21
 ## Sprays (1)
   - spray_overcharge_bonnie
 
-## UI (3)
+## UI (2)
   - player_icon_bonnie_fairy
   - player_icon_bonnie_xmas
-  - profile_icon_bonnie_empress

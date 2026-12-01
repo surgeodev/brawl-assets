@@ -1,27 +1,18 @@
 # Tick
 Rarity: Super Rare | Class: Artillery
-Total assets: 42
+Total assets: 31
 
 
-## Brawlers (8)
+## Brawlers (5)
   - Tick@4x
   - _0002_tick_headless_tickman_001
   - nn_chopsticks
   - tick
-  - tick_mecha-tick_ghidorah_1556
-  - tick_mecha-tick_ghidorah_dark_1556
-  - tick_mecha-tick_ghidorah_light_1556
   - tick_nano
 
-## Pins (9)
-  - _0000_tick_mr._krabs_tick_happy_282
+## Pins (3)
   - _0002_tick_egg_xplosive_tick_happy_284
   - champie_sticker_pin
-  - tick_mecha_tick_ ghidorah_dark_pin
-  - tick_mecha_tick_ ghidorah_light_pin
-  - tick_mecha_tick_ ghidorah_pin
-  - tick_overcharge_pin
-  - tick_sb_pin
   - tick_tickoyaki_happy_160
 
 ## Emojis (10)
@@ -36,12 +27,11 @@ Total assets: 42
   - emoji_tick_kingcrab
   - emoji_tick_nano
 
-## Sprays (3)
+## Sprays (2)
   - spray_tick_brawloween
-  - spray_tick_hypercharge
   - spray_university26_stick
 
-## UI (12)
+## UI (11)
   - icon_rank_sticker_bronze
   - icon_rank_sticker_diamond
   - icon_rank_sticker_gold
@@ -52,4 +42,4 @@ Total assets: 42
   - icon_rank_sticker_silver
   - player_icon_boba_tick
   - player_icon_tick_brawloween25
-    ... +2 more
+    ... +1 more

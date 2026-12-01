@@ -1,28 +1,30 @@
 # Pierce
 Rarity: Legendary | Class: Marksman
-Total assets: 41
+Total assets: 44
 
 
-## Brawlers (8)
+## Brawlers (9)
   - Pierce@4x
   - pierce
   - pierce_edgy_pierce_001
   - pierce_gadget_01
   - pierce_gadget_02
   - pierce_high_stakes_pierce_001
+  - pierce_miami
   - pierce_overcharge
   - pierce_pierce__vampire_hunter_001
 
 ## Portraits (1)
   - BS_Portrait_PIERCE_Export_V1
 
-## Pins (4)
+## Pins (5)
   - pierce_default_happy_513
   - pierce_default_sad_363
   - pierce_true_gold_pierce_happy_525
   - pierce_true_silver_pierce_happy_525
+  - pierce_undercover_pierce_happy_321
 
-## Emojis (15)
+## Emojis (16)
   - emoji_box_pierce
   - emoji_pierce
   - emoji_pierce_angry
@@ -33,7 +35,7 @@ Total assets: 41
   - emoji_pierce_hunter
   - emoji_pierce_hunter_chroma1
   - emoji_pierce_hunter_chroma2
-    ... +5 more
+    ... +6 more
 
 ## Sprays (6)
   - spray_box_pierce

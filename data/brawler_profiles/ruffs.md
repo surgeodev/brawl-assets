@@ -1,26 +1,21 @@
 # Ruffs
 Rarity: Mythic | Class: Support
-Total assets: 14
+Total assets: 9
 
 
-## Brawlers (4)
-  - Ruffs Alwayshasbeen Meme
+## Brawlers (2)
   - Ruffs@4x
   - _0005_ruffs_teen_ruffs_001
-  - ruffs_sous_chef_ruffs_001
 
-## Pins (5)
-  - ruffs_hypercharge_pin
+## Pins (3)
   - ruffs_marshal_pin
   - ruffs_ruffesses_ii_happy_192
   - ruffs_sandsoftime2_pin
-  - ruffs_seadog_pin
 
 ## Emojis (1)
   - emoji_ruffs_brawloween
 
-## UI (4)
+## UI (3)
   - player_icon_ruffs_brawloween25
   - player_icon_ruffs_darksands
   - player_icon_ruffs_ronin
-  - profile_icon_ruff_seadog

@@ -5,13 +5,14 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "vince",
-    "total_assets": 42,
+    "total_assets": 48,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
         "fa162035"
       ],
       "Brawlers": [
+        "fa167201",
         "fa162223",
         "fa162222",
         "fa162220",
@@ -20,6 +21,7 @@
         "fa162030"
       ],
       "Emojis": [
+        "fa167436",
         "fa162299",
         "fa162298",
         "fa162297",
@@ -36,6 +38,8 @@
         "fa162042"
       ],
       "Pins": [
+        "fa167648",
+        "fa167647",
         "fa162221",
         "fa162219",
         "fa162218",
@@ -51,12 +55,14 @@
         "fa161956"
       ],
       "Sprays": [
+        "fa167161",
         "fa162089",
         "fa162088",
         "fa162087",
         "fa162086"
       ],
       "UI": [
+        "fa167068",
         "fa162116",
         "fa162114",
         "fa162024",
@@ -74,13 +80,14 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "cosmo",
-    "total_assets": 41,
+    "total_assets": 47,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
         "fa162033"
       ],
       "Brawlers": [
+        "fa167211",
         "fa162160",
         "fa162159",
         "fa162157",
@@ -88,6 +95,7 @@
         "fa162150"
       ],
       "Emojis": [
+        "fa167421",
         "fa162248",
         "fa162247",
         "fa162246",
@@ -104,6 +112,8 @@
         "fa162040"
       ],
       "Pins": [
+        "fa167557",
+        "fa167556",
         "fa162158",
         "fa162156",
         "fa162155",
@@ -119,12 +129,14 @@
         "fa161955"
       ],
       "Sprays": [
+        "fa167157",
         "fa162085",
         "fa162084",
         "fa162083",
         "fa162082"
       ],
       "UI": [
+        "fa167067",
         "fa162117",
         "fa162115",
         "fa162020",
@@ -298,13 +310,15 @@
     "class": "Tank",
     "color": "#d850ff",
     "preview_dir": "bolt",
-    "total_assets": 52,
+    "total_assets": 55,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
         "fa150405"
       ],
       "Brawlers": [
+        "fa167182",
+        "fa166954",
         "fa158766",
         "fa158680",
         "fa150454",
@@ -318,6 +332,7 @@
         "fa150399"
       ],
       "Emojis": [
+        "fa167410",
         "fa158459",
         "fa150423",
         "fa150422",
@@ -379,7 +394,7 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "starrnova",
-    "total_assets": 59,
+    "total_assets": 62,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -388,6 +403,7 @@
         "cdn_starr_nova_emoji"
       ],
       "Emojis": [
+        "fa167418",
         "fa150308",
         "fa150306",
         "fa150305",
@@ -407,6 +423,7 @@
         "fa150278"
       ],
       "Pins": [
+        "fa167644",
         "fa157689",
         "fa157688",
         "fa150374",
@@ -427,6 +444,7 @@
         "fa150152"
       ],
       "UI": [
+        "fa167191",
         "fa158393",
         "fa150487",
         "fa150486",
@@ -740,13 +758,14 @@
     "class": "Marksman",
     "color": "#fff11e",
     "preview_dir": "pierce",
-    "total_assets": 41,
+    "total_assets": 44,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
         "fa125761"
       ],
       "Brawlers": [
+        "fa167004",
         "fa135748",
         "fa135032",
         "fa134879",
@@ -757,6 +776,7 @@
         "fa125521"
       ],
       "Emojis": [
+        "fa167405",
         "fa135649",
         "fa125637",
         "fa125636",
@@ -774,6 +794,7 @@
         "fa125624"
       ],
       "Pins": [
+        "fa167637",
         "fa135775",
         "fa135774",
         "fa125527",
@@ -1225,7 +1246,7 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "lumi",
-    "total_assets": 30,
+    "total_assets": 31,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -1246,6 +1267,7 @@
         "fa99827"
       ],
       "Pins": [
+        "fa167547",
         "fa99642",
         "fa91247",
         "fa90466",
@@ -1421,7 +1443,7 @@
     "class": "Artillery",
     "color": "#fe5e72",
     "preview_dir": "juju",
-    "total_assets": 32,
+    "total_assets": 15,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -1429,40 +1451,19 @@
         "fa104810",
         "fa91243",
         "fa91242",
-        "fa80283",
-        "fa80250",
-        "fa80247",
-        "fa80084",
-        "fa80082"
+        "fa80283"
       ],
       "Emojis": [
         "fa150293",
         "fa104864"
       ],
-      "LoadingScreens": [
-        "fa79969"
-      ],
       "Pins": [
         "fa150145",
         "fa91241",
-        "fa90456",
-        "fa80045",
-        "fa80044",
-        "fa80043",
-        "fa80042",
-        "fa80041",
-        "fa80040",
-        "fa80039",
-        "fa80038",
-        "fa80037",
-        "fa80036"
-      ],
-      "Portraits": [
-        "fa79943"
+        "fa90456"
       ],
       "Sprays": [
-        "fa104945",
-        "fa79946"
+        "fa104945"
       ],
       "UI": [
         "fa150381",
@@ -1478,7 +1479,7 @@
     "class": "Assassin",
     "color": "#d850ff",
     "preview_dir": "shade",
-    "total_assets": 49,
+    "total_assets": 30,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -1489,12 +1490,7 @@
         "fa121473",
         "fa95464",
         "fa91271",
-        "fa91270",
-        "fa80279",
-        "fa80249",
-        "fa80248",
-        "fa80083",
-        "fa80081"
+        "fa91270"
       ],
       "Emojis": [
         "fa162236",
@@ -1510,39 +1506,21 @@
         "fa99852",
         "fa95695"
       ],
-      "LoadingScreens": [
-        "fa79967"
-      ],
       "Pins": [
         "fa162072",
         "fa162071",
-        "fa162070",
-        "fa80079",
-        "fa80078",
-        "fa80077",
-        "fa80076",
-        "fa80075",
-        "fa80074",
-        "fa80073",
-        "fa80072",
-        "fa80071",
-        "fa80070"
-      ],
-      "Portraits": [
-        "fa79944"
+        "fa162070"
       ],
       "Sprays": [
         "fa125717",
-        "fa100126",
-        "fa79945"
+        "fa100126"
       ],
       "UI": [
         "fa161989",
         "fa161988",
         "fa161986",
         "fa161983",
-        "fa125664",
-        "fa80126"
+        "fa125664"
       ]
     }
   },
@@ -1552,7 +1530,7 @@
     "class": "Assassin",
     "color": "#fff11e",
     "preview_dir": "kenji",
-    "total_assets": 58,
+    "total_assets": 36,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -1568,11 +1546,7 @@
         "fa85959",
         "fa85958",
         "fa80289",
-        "fa80285",
-        "fa77867",
-        "fa77866",
-        "fa77460",
-        "fa77459"
+        "fa80285"
       ],
       "Emojis": [
         "fa158512",
@@ -1589,43 +1563,21 @@
         "fa95634",
         "fa95633"
       ],
-      "LoadingScreens": [
-        "fa77445"
-      ],
       "Pins": [
         "fa157696",
         "fa86536",
         "fa86534",
-        "fa86533",
-        "fa77554",
-        "fa77553",
-        "fa77457",
-        "fa77456",
-        "fa77455",
-        "fa77454",
-        "fa77453",
-        "fa77452",
-        "fa77451",
-        "fa77450",
-        "fa77449",
-        "fa77448"
-      ],
-      "Portraits": [
-        "fa77458"
+        "fa86533"
       ],
       "Sprays": [
         "fa95563",
-        "fa95557",
-        "fa76534"
+        "fa95557"
       ],
       "UI": [
         "fa158429",
         "fa95601",
         "fa95444",
-        "fa86670",
-        "fa77462",
-        "fa77461",
-        "fa76687"
+        "fa86670"
       ]
     }
   },
@@ -1635,51 +1587,23 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "moe",
-    "total_assets": 31,
+    "total_assets": 7,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158836",
-        "fa85949",
-        "fa80264",
-        "fa80263",
-        "fa77865",
-        "fa77864",
-        "fa77464",
-        "fa77463"
+        "fa85949"
       ],
       "Emojis": [
         "fa158514"
       ],
-      "LoadingScreens": [
-        "fa76388"
-      ],
       "Pins": [
         "fa157693",
         "fa90471",
-        "fa86549",
-        "fa77545",
-        "fa77544",
-        "fa76481",
-        "fa76480",
-        "fa76479",
-        "fa76478",
-        "fa76477",
-        "fa76476",
-        "fa76475",
-        "fa76474",
-        "fa76473",
-        "fa67666"
+        "fa86549"
       ],
       "Sprays": [
-        "fa100124",
-        "fa76522"
-      ],
-      "UI": [
-        "fa77476",
-        "fa77475",
-        "fa77466",
-        "fa77465"
+        "fa100124"
       ]
     }
   },
@@ -1689,52 +1613,25 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "clancy",
-    "total_assets": 30,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167209",
         "fa134976",
         "fa95460",
-        "fa95436",
-        "fa77569",
-        "fa77568",
-        "fa77567",
-        "fa75289",
-        "fa75288"
+        "fa95436"
       ],
       "Emojis": [
+        "fa167422",
         "fa95657",
         "fa95656"
       ],
-      "LoadingScreens": [
-        "fa75087"
-      ],
       "Pins": [
-        "fa77570",
-        "fa74854",
-        "fa74853",
-        "fa74852",
-        "fa74851",
-        "fa74850",
-        "fa74849",
-        "fa74848",
-        "fa74847",
-        "fa74846",
-        "fa74845"
-      ],
-      "Portraits": [
-        "fa75084"
+        "fa167555"
       ],
       "Sprays": [
-        "fa95559",
-        "fa75086"
-      ],
-      "UI": [
-        "fa75103",
-        "fa75102",
-        "fa75097",
-        "fa75096",
-        "fa74917"
+        "fa95559"
       ]
     }
   },
@@ -1744,64 +1641,39 @@
     "class": "Support",
     "color": "#d850ff",
     "preview_dir": "berry",
-    "total_assets": 42,
+    "total_assets": 23,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167772",
         "fa158768",
         "fa134962",
         "fa121490",
-        "fa86285",
-        "fa77579",
-        "fa77578",
-        "fa75287",
-        "fa75286",
-        "fa72752"
+        "fa86285"
       ],
       "Emojis": [
         "fa158492",
         "fa120792",
         "fa99766"
       ],
-      "LoadingScreens": [
-        "fa74727"
-      ],
       "Pins": [
         "fa157670",
         "fa99872",
         "fa86588",
-        "fa86519",
-        "fa77577",
-        "fa77576",
-        "fa74844",
-        "fa74843",
-        "fa74842",
-        "fa74841",
-        "fa74840",
-        "fa74839",
-        "fa74838",
-        "fa74837",
-        "fa74836",
-        "fa74835"
-      ],
-      "Portraits": [
-        "fa74734"
-      ],
-      "Sprays": [
-        "fa74745"
+        "fa86519"
       ],
       "UI": [
+        "fa167120",
+        "fa166965",
+        "fa166964",
+        "fa166963",
+        "fa166962",
         "fa158413",
         "fa121517",
         "fa100051",
         "fa86665",
         "fa86647",
-        "fa85940",
-        "fa75101",
-        "fa75100",
-        "fa75099",
-        "fa75098",
-        "fa74919"
+        "fa85940"
       ]
     }
   },
@@ -1811,7 +1683,7 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "lily",
-    "total_assets": 45,
+    "total_assets": 24,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
@@ -1824,11 +1696,7 @@
         "fa135711",
         "fa135009",
         "fa95433",
-        "fa80284",
-        "fa72773",
-        "fa72771",
-        "fa72466",
-        "fa72465"
+        "fa80284"
       ],
       "Emojis": [
         "fa162288",
@@ -1838,29 +1706,12 @@
         "fa99826",
         "fa95690"
       ],
-      "LoadingScreens": [
-        "fa72135"
-      ],
       "Pins": [
         "fa162055",
         "fa135792",
         "fa135791",
         "fa135790",
-        "fa99876",
-        "fa80049",
-        "fa72417",
-        "fa72416",
-        "fa72415",
-        "fa72414",
-        "fa72413",
-        "fa72412",
-        "fa72411",
-        "fa72410",
-        "fa72409",
-        "fa72408"
-      ],
-      "Portraits": [
-        "fa72180"
+        "fa99876"
       ],
       "Sprays": [
         "fa100117",
@@ -1869,11 +1720,7 @@
       ],
       "UI": [
         "fa135150",
-        "fa100091",
-        "fa80114",
-        "fa72469",
-        "fa72468",
-        "fa72228"
+        "fa100091"
       ]
     }
   },
@@ -1883,65 +1730,30 @@
     "class": "Tank",
     "color": "#fff11e",
     "preview_dir": "draco",
-    "total_assets": 41,
+    "total_assets": 12,
     "skins": [],
     "asset_types": {
-      "Backgrounds": [
-        "fa72460"
-      ],
       "Brawlers": [
+        "fa167187",
         "fa134983",
-        "fa121495",
-        "fa72774",
-        "fa72744",
-        "fa72464",
-        "fa72463"
+        "fa121495"
       ],
       "Emojis": [
+        "fa167413",
         "fa120803",
         "fa99800"
       ],
-      "LoadingScreens": [
-        "fa72770"
-      ],
       "Pins": [
-        "fa77563",
-        "fa76463",
-        "fa76462",
-        "fa76461",
-        "fa76460",
-        "fa76459",
-        "fa76458",
-        "fa76457",
-        "fa76456",
-        "fa76434",
-        "fa72483",
-        "fa72482",
-        "fa72481",
-        "fa72480",
-        "fa72479",
-        "fa72478",
-        "fa72477",
-        "fa72476",
-        "fa72475",
-        "fa72474"
-      ],
-      "Portraits": [
-        "fa72461"
+        "fa167598",
+        "fa167597",
+        "fa167596"
       ],
       "Sprays": [
         "fa120898",
-        "fa100121",
-        "fa76520",
-        "fa72473"
+        "fa100121"
       ],
       "UI": [
-        "fa121516",
-        "fa76676",
-        "fa72472",
-        "fa72471",
-        "fa72470",
-        "fa72467"
+        "fa121516"
       ]
     }
   },
@@ -1951,7 +1763,7 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "angelo",
-    "total_assets": 37,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -1959,11 +1771,7 @@
         "fa125483",
         "fa125482",
         "fa125481",
-        "fa95489",
-        "fa75105",
-        "fa68290",
-        "fa67972",
-        "fa67971"
+        "fa95489"
       ],
       "Emojis": [
         "fa125599",
@@ -1971,37 +1779,9 @@
         "fa125585",
         "fa95644"
       ],
-      "Pins": [
-        "fa74820",
-        "fa74774",
-        "fa69351",
-        "fa69350",
-        "fa67733",
-        "fa67732",
-        "fa67731",
-        "fa67730",
-        "fa67729",
-        "fa67728",
-        "fa67727",
-        "fa67726",
-        "fa67725",
-        "fa67724"
-      ],
-      "Portraits": [
-        "fa67632"
-      ],
-      "Sprays": [
-        "fa74746",
-        "fa67747"
-      ],
       "UI": [
         "fa125641",
-        "fa95586",
-        "fa75111",
-        "fa75089",
-        "fa67974",
-        "fa67973",
-        "fa67919"
+        "fa95586"
       ]
     }
   },
@@ -2011,7 +1791,7 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "melodie",
-    "total_assets": 31,
+    "total_assets": 12,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -2021,43 +1801,18 @@
         "fa86283",
         "fa85967",
         "fa85966",
-        "fa85965",
-        "fa68291",
-        "fa67629"
+        "fa85965"
       ],
       "Emojis": [
         "fa135644",
         "fa120836"
       ],
-      "LoadingScreens": [
-        "fa67630"
-      ],
       "Pins": [
         "fa135799",
-        "fa86592",
-        "fa69352",
-        "fa69349",
-        "fa67812",
-        "fa67811",
-        "fa67810",
-        "fa67809",
-        "fa67808",
-        "fa67807",
-        "fa67806",
-        "fa67805",
-        "fa67804",
-        "fa67803"
-      ],
-      "Portraits": [
-        "fa67813"
-      ],
-      "Sprays": [
-        "fa67958"
+        "fa86592"
       ],
       "UI": [
-        "fa86669",
-        "fa74912",
-        "fa67937"
+        "fa86669"
       ]
     }
   },
@@ -2067,27 +1822,16 @@
     "class": "Artillery",
     "color": "#d850ff",
     "preview_dir": "larryandlawrie",
-    "total_assets": 13,
+    "total_assets": 4,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa80288",
         "fa80287",
-        "fa80286",
-        "fa80278",
-        "fa80277",
-        "fa80276",
-        "fa72751"
+        "fa80286"
       ],
       "Pins": [
-        "fa135796",
-        "fa80048",
-        "fa80047",
-        "fa80046",
-        "fa72399"
-      ],
-      "UI": [
-        "fa72233"
+        "fa135796"
       ]
     }
   },
@@ -2097,33 +1841,17 @@
     "class": "Support",
     "color": "#fff11e",
     "preview_dir": "kit",
-    "total_assets": 34,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162183",
         "fa135006",
-        "fa85961",
-        "fa66944",
-        "fa65483",
-        "fa65482",
-        "fa65481",
-        "fa65480"
+        "fa85961"
       ],
       "Emojis": [
         "fa162287",
-        "fa99825",
-        "fa65600",
-        "fa65599",
-        "fa65598",
-        "fa65593",
-        "fa65592",
-        "fa65591",
-        "fa65590",
-        "fa65589",
-        "fa65588",
-        "fa65587",
-        "fa65586"
+        "fa99825"
       ],
       "Pins": [
         "fa162054",
@@ -2133,11 +1861,7 @@
         "fa99976",
         "fa99975",
         "fa99974",
-        "fa86535",
-        "fa77552",
-        "fa76470",
-        "fa65750",
-        "fa65748"
+        "fa86535"
       ],
       "Sprays": [
         "fa100122"
@@ -2150,15 +1874,13 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "mico",
-    "total_assets": 24,
+    "total_assets": 22,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158771",
         "fa135021",
-        "fa95462",
-        "fa72754",
-        "fa72753"
+        "fa95462"
       ],
       "Emojis": [
         "fa158499",
@@ -2167,10 +1889,10 @@
       "Pins": [
         "fa157676",
         "fa157675",
-        "fa157674",
-        "fa65749"
+        "fa157674"
       ],
       "UI": [
+        "fa167497",
         "fa158416",
         "fa120221",
         "fa120220",
@@ -2193,37 +1915,18 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "charlie",
-    "total_assets": 19,
+    "total_assets": 4,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa134972",
-        "fa121492",
-        "fa72741",
-        "fa72740",
-        "fa72739"
+        "fa121492"
       ],
       "Emojis": [
         "fa120823"
       ],
-      "Pins": [
-        "fa72369",
-        "fa72368",
-        "fa72367",
-        "fa72366",
-        "fa72365",
-        "fa72364",
-        "fa72363",
-        "fa72362",
-        "fa72361"
-      ],
-      "Sprays": [
-        "fa72324"
-      ],
       "UI": [
-        "fa121530",
-        "fa76673",
-        "fa72232"
+        "fa121530"
       ]
     }
   },
@@ -2233,15 +1936,12 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "chuck",
-    "total_assets": 29,
+    "total_assets": 15,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162138",
-        "fa134975",
-        "fa72743",
-        "fa72742",
-        "fa67817"
+        "fa134975"
       ],
       "Emojis": [
         "fa162234",
@@ -2250,20 +1950,10 @@
       "Pins": [
         "fa162045",
         "fa91220",
-        "fa90436",
-        "fa67714",
-        "fa67713",
-        "fa67712",
-        "fa67711",
-        "fa67710",
-        "fa67709",
-        "fa67708",
-        "fa67702",
-        "fa67701"
+        "fa90436"
       ],
       "Sprays": [
-        "fa100119",
-        "fa67750"
+        "fa100119"
       ],
       "UI": [
         "fa162021",
@@ -2272,8 +1962,7 @@
         "fa161973",
         "fa161972",
         "fa161971",
-        "fa90905",
-        "fa67926"
+        "fa90905"
       ]
     }
   },
@@ -2283,20 +1972,14 @@
     "class": "Damage Dealer",
     "color": "#d850ff",
     "preview_dir": "pearl",
-    "total_assets": 10,
+    "total_assets": 6,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135033",
-        "fa69360",
-        "fa69359"
+        "fa135033"
       ],
       "Emojis": [
         "fa104882"
-      ],
-      "Pins": [
-        "fa77534",
-        "fa76443"
       ],
       "Sprays": [
         "fa120915",
@@ -2314,15 +1997,13 @@
     "class": "Support",
     "color": "#fe5e72",
     "preview_dir": "doug",
-    "total_assets": 18,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162181",
         "fa135709",
-        "fa134982",
-        "fa69356",
-        "fa69355"
+        "fa134982"
       ],
       "Emojis": [
         "fa162286",
@@ -2333,8 +2014,7 @@
       "Pins": [
         "fa162048",
         "fa135793",
-        "fa99907",
-        "fa74779"
+        "fa99907"
       ],
       "Sprays": [
         "fa134812",
@@ -2342,8 +2022,7 @@
       ],
       "UI": [
         "fa135144",
-        "fa100079",
-        "fa74926"
+        "fa100079"
       ]
     }
   },
@@ -2353,19 +2032,14 @@
     "class": "Assassin",
     "color": "#fff11e",
     "preview_dir": "cordelius",
-    "total_assets": 30,
+    "total_assets": 12,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa135710",
         "fa135708",
         "fa135707",
-        "fa134977",
-        "fa80281",
-        "fa69354",
-        "fa69353",
-        "fa67982",
-        "fa67829"
+        "fa134977"
       ],
       "Emojis": [
         "fa135600",
@@ -2375,26 +2049,11 @@
       "Pins": [
         "fa135789",
         "fa135788",
-        "fa135787",
-        "fa80021",
-        "fa80020",
-        "fa80019",
-        "fa80018",
-        "fa80017",
-        "fa80016",
-        "fa80015",
-        "fa80014",
-        "fa80013",
-        "fa67658"
-      ],
-      "Sprays": [
-        "fa79958",
-        "fa67760"
+        "fa135787"
       ],
       "UI": [
         "fa135142",
-        "fa90910",
-        "fa67928"
+        "fa90910"
       ]
     }
   },
@@ -2404,10 +2063,14 @@
     "class": "Tank",
     "color": "#d850ff",
     "preview_dir": "hank",
-    "total_assets": 71,
+    "total_assets": 58,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167392",
+        "fa167379",
+        "fa167365",
+        "fa167221",
         "fa162167",
         "fa150393",
         "fa135746",
@@ -2420,6 +2083,10 @@
         "fa96908"
       ],
       "Emojis": [
+        "fa167493",
+        "fa167483",
+        "fa167471",
+        "fa167448",
         "fa162279",
         "fa150298",
         "fa150264",
@@ -2447,8 +2114,7 @@
         "fa99780",
         "fa95720",
         "fa95655",
-        "fa95616",
-        "fa65594"
+        "fa95616"
       ],
       "Pins": [
         "fa162053",
@@ -2458,27 +2124,7 @@
         "fa90547",
         "fa90450",
         "fa86610",
-        "fa86607",
-        "fa79992",
-        "fa79982",
-        "fa77556",
-        "fa76518",
-        "fa76482",
-        "fa76453",
-        "fa76439",
-        "fa74872",
-        "fa74863",
-        "fa74767",
-        "fa72452",
-        "fa72441",
-        "fa72425",
-        "fa72383",
-        "fa67791",
-        "fa67723",
-        "fa67706",
-        "fa67689",
-        "fa67683",
-        "fa67642"
+        "fa86607"
       ],
       "Sprays": [
         "fa104953",
@@ -2496,32 +2142,23 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "maisie",
-    "total_assets": 14,
+    "total_assets": 5,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135014",
-        "fa80261",
-        "fa80259",
-        "fa80258",
-        "fa69358",
-        "fa69357"
+        "fa135014"
       ],
       "Emojis": [
         "fa135675"
       ],
       "Pins": [
-        "fa135785",
-        "fa80053",
-        "fa80052",
-        "fa80051"
+        "fa135785"
       ],
       "Sprays": [
         "fa134821"
       ],
       "UI": [
-        "fa86679",
-        "fa80117"
+        "fa86679"
       ]
     }
   },
@@ -2531,7 +2168,7 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "willow",
-    "total_assets": 14,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
@@ -2540,25 +2177,18 @@
       "Brawlers": [
         "fa135054",
         "fa125523",
-        "fa95434",
-        "fa80275",
-        "fa72765",
-        "fa72764"
+        "fa95434"
       ],
       "Emojis": [
         "fa125674",
         "fa95700"
-      ],
-      "Pins": [
-        "fa80080"
       ],
       "Sprays": [
         "fa125720",
         "fa95565"
       ],
       "UI": [
-        "fa125665",
-        "fa80127"
+        "fa125665"
       ]
     }
   },
@@ -2568,13 +2198,15 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "rt",
-    "total_assets": 140,
+    "total_assets": 123,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
         "fa125764"
       ],
       "Brawlers": [
+        "fa167214",
+        "fa167198",
         "fa162149",
         "fa162148",
         "fa162147",
@@ -2607,13 +2239,11 @@
         "fa91066",
         "fa90380",
         "fa86505",
-        "fa86504",
-        "fa69362",
-        "fa69361",
-        "fa67997",
-        "fa67963"
+        "fa86504"
       ],
       "Emojis": [
+        "fa167426",
+        "fa167424",
         "fa162256",
         "fa162255",
         "fa162254",
@@ -2657,8 +2287,7 @@
       ],
       "LoadingScreens": [
         "fa150142",
-        "fa96619",
-        "fa79968"
+        "fa96619"
       ],
       "Pins": [
         "fa157698",
@@ -2676,13 +2305,14 @@
         "fa126107",
         "fa126106",
         "fa99997",
-        "fa99927",
-        "fa76420",
-        "fa74786",
-        "fa72446",
-        "fa67985"
+        "fa99927"
       ],
       "Portraits": [
+        "fa166949",
+        "fa166948",
+        "fa166946",
+        "fa166945",
+        "fa166944",
         "fa150277",
         "fa126147"
       ],
@@ -2696,13 +2326,10 @@
         "fa126148",
         "fa125710",
         "fa104935",
-        "fa100125",
-        "fa79961",
-        "fa74744",
-        "fa74739",
-        "fa67756"
+        "fa100125"
       ],
       "UI": [
+        "fa167207",
         "fa126217",
         "fa126216",
         "fa121723",
@@ -2711,21 +2338,7 @@
         "fa100252",
         "fa100224",
         "fa91074",
-        "fa91073",
-        "fa77513",
-        "fa77508",
-        "fa77498",
-        "fa77494",
-        "fa74915",
-        "fa74902",
-        "fa74887",
-        "fa72304",
-        "fa72303",
-        "fa72302",
-        "fa72241",
-        "fa67991",
-        "fa67959",
-        "fa67953"
+        "fa91073"
       ]
     }
   },
@@ -2735,10 +2348,11 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "mandy",
-    "total_assets": 22,
+    "total_assets": 25,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167788",
         "fa162168",
         "fa135016",
         "fa121475",
@@ -2756,19 +2370,21 @@
         "fa162057",
         "fa91249",
         "fa90514",
-        "fa90467",
-        "fa77551",
-        "fa76472"
+        "fa90467"
       ],
       "Sprays": [
         "fa90600",
         "fa90595"
       ],
       "UI": [
+        "fa167123",
+        "fa166986",
+        "fa166985",
+        "fa166984",
+        "fa166983",
         "fa121501",
         "fa90932",
-        "fa90931",
-        "fa76690"
+        "fa90931"
       ]
     }
   },
@@ -2811,14 +2427,13 @@
     "class": "Damage Dealer",
     "color": "#fff11e",
     "preview_dir": "chester",
-    "total_assets": 16,
+    "total_assets": 17,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167775",
         "fa134974",
-        "fa90370",
-        "fa67824",
-        "fa66367"
+        "fa90370"
       ],
       "Emojis": [
         "fa104852"
@@ -2826,19 +2441,21 @@
       "Pins": [
         "fa91218",
         "fa90510",
-        "fa90435",
-        "fa77571",
-        "fa67653"
+        "fa90435"
       ],
       "Sprays": [
         "fa90591"
       ],
       "UI": [
+        "fa167121",
+        "fa166993",
+        "fa166974",
+        "fa166973",
+        "fa166972",
+        "fa166971",
         "fa104796",
         "fa104765",
-        "fa90904",
-        "fa76674",
-        "fa67925"
+        "fa90904"
       ]
     }
   },
@@ -2848,14 +2465,11 @@
     "class": "Tank",
     "color": "#fe5e72",
     "preview_dir": "buster",
-    "total_assets": 19,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa134973",
-        "fa72758",
-        "fa66371",
-        "fa66363"
+        "fa134973"
       ],
       "Emojis": [
         "fa99791"
@@ -2864,21 +2478,16 @@
         "fa99995",
         "fa99994",
         "fa91164",
-        "fa90433",
-        "fa74770",
-        "fa72405"
+        "fa90433"
       ],
       "Sprays": [
-        "fa90589",
-        "fa72327"
+        "fa90589"
       ],
       "UI": [
         "fa100052",
         "fa95590",
         "fa95589",
-        "fa90900",
-        "fa74880",
-        "fa72262"
+        "fa90900"
       ]
     }
   },
@@ -2888,15 +2497,14 @@
     "class": "Support",
     "color": "#5ab3ff",
     "preview_dir": "gus",
-    "total_assets": 21,
+    "total_assets": 17,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa150428",
         "fa134998",
         "fa121489",
-        "fa95435",
-        "fa67814"
+        "fa95435"
       ],
       "Emojis": [
         "fa150252",
@@ -2906,10 +2514,7 @@
       ],
       "Pins": [
         "fa150118",
-        "fa99999",
-        "fa77557",
-        "fa76468",
-        "fa67661"
+        "fa99999"
       ],
       "Sprays": [
         "fa150121",
@@ -2930,7 +2535,7 @@
     "class": "Assassin",
     "color": "#d850ff",
     "preview_dir": "sam",
-    "total_assets": 16,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -2955,9 +2560,7 @@
       "UI": [
         "fa95531",
         "fa95494",
-        "fa95443",
-        "fa74890",
-        "fa74889"
+        "fa95443"
       ]
     }
   },
@@ -2967,27 +2570,19 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "otis",
-    "total_assets": 11,
+    "total_assets": 5,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa150362",
-        "fa135029",
-        "fa80272",
-        "fa80271"
+        "fa135029"
       ],
       "Pins": [
-        "fa150092",
-        "fa80066",
-        "fa80005"
-      ],
-      "Sprays": [
-        "fa79951"
+        "fa150092"
       ],
       "UI": [
         "fa150174",
-        "fa90940",
-        "fa80121"
+        "fa90940"
       ]
     }
   },
@@ -2997,7 +2592,7 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "bonnie",
-    "total_assets": 21,
+    "total_assets": 18,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3005,8 +2600,7 @@
         "fa135751",
         "fa135750",
         "fa134966",
-        "fa85943",
-        "fa66359"
+        "fa85943"
       ],
       "Emojis": [
         "fa135653",
@@ -3020,16 +2614,14 @@
         "fa135778",
         "fa135777",
         "fa99873",
-        "fa86522",
-        "fa74776"
+        "fa86522"
       ],
       "Sprays": [
         "fa100118"
       ],
       "UI": [
         "fa135137",
-        "fa86648",
-        "fa74908"
+        "fa86648"
       ]
     }
   },
@@ -3039,7 +2631,7 @@
     "class": "Marksman",
     "color": "#fe5e72",
     "preview_dir": "janet",
-    "total_assets": 18,
+    "total_assets": 17,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3067,8 +2659,7 @@
         "fa150180",
         "fa104758",
         "fa90924",
-        "fa86668",
-        "fa74897"
+        "fa86668"
       ]
     }
   },
@@ -3078,7 +2669,7 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "eve",
-    "total_assets": 77,
+    "total_assets": 49,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
@@ -3100,12 +2691,7 @@
         "fa100196",
         "fa100195",
         "fa90351",
-        "fa90350",
-        "fa76426",
-        "fa76424",
-        "fa72308",
-        "fa72307",
-        "fa72141"
+        "fa90350"
       ],
       "Brawlers": [
         "fa162224",
@@ -3115,11 +2701,7 @@
         "fa100256",
         "fa100211",
         "fa86290",
-        "fa85952",
-        "fa75088",
-        "fa74738",
-        "fa74737",
-        "fa72745"
+        "fa85952"
       ],
       "Emojis": [
         "fa162258"
@@ -3133,20 +2715,7 @@
         "fa91229",
         "fa90578",
         "fa86589",
-        "fa86530",
-        "fa76466",
-        "fa76465",
-        "fa76438",
-        "fa76436",
-        "fa76435",
-        "fa72356"
-      ],
-      "Sprays": [
-        "fa76533",
-        "fa76532",
-        "fa76531",
-        "fa76530",
-        "fa76529"
+        "fa86530"
       ],
       "UI": [
         "fa158639",
@@ -3160,15 +2729,7 @@
         "fa100218",
         "fa100217",
         "fa100216",
-        "fa100215",
-        "fa77481",
-        "fa77479",
-        "fa77478",
-        "fa74939",
-        "fa72277",
-        "fa72260",
-        "fa72259",
-        "fa72229"
+        "fa100215"
       ]
     }
   },
@@ -3178,15 +2739,12 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "fang",
-    "total_assets": 23,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa150426",
-        "fa134987",
-        "fa72746",
-        "fa67816",
-        "fa67815"
+        "fa134987"
       ],
       "Emojis": [
         "fa150254",
@@ -3195,24 +2753,13 @@
       "Pins": [
         "fa150117",
         "fa100000",
-        "fa91230",
-        "fa77558",
-        "fa76467",
-        "fa72396",
-        "fa67660",
-        "fa67659"
+        "fa91230"
       ],
       "Sprays": [
-        "fa150123",
-        "fa72325"
+        "fa150123"
       ],
       "UI": [
-        "fa100084",
-        "fa80108",
-        "fa76684",
-        "fa72224",
-        "fa67934",
-        "fa67933"
+        "fa100084"
       ]
     }
   },
@@ -3222,15 +2769,13 @@
     "class": "Damage Dealer",
     "color": "#d850ff",
     "preview_dir": "lola",
-    "total_assets": 11,
+    "total_assets": 8,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162225",
         "fa135013",
-        "fa85963",
-        "fa80257",
-        "fa66374"
+        "fa85963"
       ],
       "Emojis": [
         "fa162257"
@@ -3243,8 +2788,7 @@
         "fa90594"
       ],
       "UI": [
-        "fa86678",
-        "fa80115"
+        "fa86678"
       ]
     }
   },
@@ -3254,7 +2798,7 @@
     "class": "Tank",
     "color": "#fff11e",
     "preview_dir": "meg",
-    "total_assets": 31,
+    "total_assets": 28,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
@@ -3284,9 +2828,7 @@
         "fa157697",
         "fa135718",
         "fa91261",
-        "fa90515",
-        "fa74813",
-        "fa72386"
+        "fa90515"
       ],
       "Sprays": [
         "fa150149",
@@ -3299,8 +2841,7 @@
         "fa157594",
         "fa157593",
         "fa157592",
-        "fa95493",
-        "fa74940"
+        "fa95493"
       ]
     }
   },
@@ -3310,7 +2851,7 @@
     "class": "Tank",
     "color": "#d850ff",
     "preview_dir": "ash",
-    "total_assets": 25,
+    "total_assets": 18,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3319,8 +2860,7 @@
         "fa134959",
         "fa95488",
         "fa95471",
-        "fa86291",
-        "fa80246"
+        "fa86291"
       ],
       "Emojis": [
         "fa158458",
@@ -3334,8 +2874,7 @@
         "fa91117",
         "fa90478",
         "fa90426",
-        "fa86587",
-        "fa80010"
+        "fa86587"
       ],
       "Sprays": [
         "fa162081",
@@ -3343,12 +2882,7 @@
       ],
       "UI": [
         "fa134932",
-        "fa134931",
-        "fa77488",
-        "fa77486",
-        "fa77485",
-        "fa72276",
-        "fa72275"
+        "fa134931"
       ]
     }
   },
@@ -3402,59 +2936,28 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "buzz",
-    "total_assets": 41,
+    "total_assets": 12,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167006",
         "fa134969",
         "fa104799",
-        "fa85944",
-        "fa72736",
-        "fa72735",
-        "fa67981",
-        "fa67822",
-        "fa67821",
-        "fa67820",
-        "fa66368"
+        "fa85944"
       ],
       "Emojis": [
+        "fa167399",
         "fa104846"
       ],
       "Pins": [
+        "fa167554",
         "fa90527",
-        "fa86524",
-        "fa77573",
-        "fa76454",
-        "fa72427",
-        "fa72426",
-        "fa72424",
-        "fa72423",
-        "fa72422",
-        "fa72421",
-        "fa72420",
-        "fa72419",
-        "fa72392",
-        "fa72346",
-        "fa72345",
-        "fa67669",
-        "fa67652",
-        "fa67645",
-        "fa67644"
-      ],
-      "Sprays": [
-        "fa72321",
-        "fa67759"
+        "fa86524"
       ],
       "UI": [
         "fa104769",
         "fa86706",
-        "fa86654",
-        "fa76672",
-        "fa76671",
-        "fa74899",
-        "fa72247",
-        "fa72225",
-        "fa67924"
+        "fa86654"
       ]
     }
   },
@@ -3505,32 +3008,36 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "squeak",
-    "total_assets": 14,
+    "total_assets": 16,
     "skins": [],
     "asset_types": {
+      "Backgrounds": [
+        "fa166955"
+      ],
       "Brawlers": [
+        "fa167189",
         "fa135048",
-        "fa125492",
-        "fa67840"
+        "fa125492"
       ],
       "Emojis": [
+        "fa167415",
         "fa125594",
         "fa95697",
         "fa95620"
       ],
       "Pins": [
+        "fa167643",
+        "fa167642",
+        "fa167641",
         "fa91267",
-        "fa90482",
-        "fa76501"
+        "fa90482"
       ],
       "Sprays": [
-        "fa125718",
-        "fa76547"
+        "fa125718"
       ],
       "UI": [
         "fa125658",
-        "fa95569",
-        "fa77469"
+        "fa95569"
       ]
     }
   },
@@ -3540,15 +3047,12 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "belle",
-    "total_assets": 20,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162137",
-        "fa134965",
-        "fa67979",
-        "fa66358",
-        "fa66357"
+        "fa134965"
       ],
       "Emojis": [
         "fa162232",
@@ -3558,20 +3062,14 @@
         "fa162069",
         "fa162044",
         "fa99933",
-        "fa91122",
-        "fa77580",
-        "fa76446",
-        "fa67667"
+        "fa91122"
       ],
       "Sprays": [
-        "fa100103",
-        "fa67757"
+        "fa100103"
       ],
       "UI": [
         "fa100071",
-        "fa90894",
-        "fa76667",
-        "fa74888"
+        "fa90894"
       ]
     }
   },
@@ -3581,7 +3079,7 @@
     "class": "Assassin",
     "color": "#d850ff",
     "preview_dir": "stu",
-    "total_assets": 13,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3599,11 +3097,7 @@
         "fa104900"
       ],
       "Pins": [
-        "fa86565",
-        "fa80008"
-      ],
-      "Sprays": [
-        "fa79950"
+        "fa86565"
       ]
     }
   },
@@ -3613,14 +3107,12 @@
     "class": "Support",
     "color": "#fe5e72",
     "preview_dir": "ruffs",
-    "total_assets": 14,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa135042",
-        "fa104727",
-        "fa80274",
-        "fa66383"
+        "fa104727"
       ],
       "Emojis": [
         "fa104895"
@@ -3628,15 +3120,12 @@
       "Pins": [
         "fa91263",
         "fa90474",
-        "fa90473",
-        "fa80007",
-        "fa74787"
+        "fa90473"
       ],
       "UI": [
         "fa104749",
         "fa90946",
-        "fa86689",
-        "fa74921"
+        "fa86689"
       ]
     }
   },
@@ -3646,24 +3135,19 @@
     "class": "Assassin",
     "color": "#d850ff",
     "preview_dir": "edgar",
-    "total_assets": 44,
+    "total_assets": 22,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167200",
         "fa150427",
         "fa134985",
         "fa95447",
         "fa95446",
-        "fa95445",
-        "fa80256",
-        "fa80255",
-        "fa80254",
-        "fa80253",
-        "fa80252",
-        "fa80251",
-        "fa67830"
+        "fa95445"
       ],
       "Emojis": [
+        "fa167438",
         "fa150251",
         "fa95708",
         "fa95662",
@@ -3671,24 +3155,10 @@
       ],
       "Pins": [
         "fa150115",
-        "fa90531",
-        "fa80032",
-        "fa80031",
-        "fa80030",
-        "fa80029",
-        "fa80028",
-        "fa80027",
-        "fa80026",
-        "fa80025",
-        "fa80024",
-        "fa80023",
-        "fa80022",
-        "fa67647"
+        "fa90531"
       ],
       "Sprays": [
-        "fa150122",
-        "fa79959",
-        "fa67752"
+        "fa150122"
       ],
       "UI": [
         "fa150205",
@@ -3698,10 +3168,7 @@
         "fa150200",
         "fa95572",
         "fa90920",
-        "fa90913",
-        "fa80106",
-        "fa74898",
-        "fa67931"
+        "fa90913"
       ]
     }
   },
@@ -3711,15 +3178,13 @@
     "class": "Support",
     "color": "#fe5e72",
     "preview_dir": "byron",
-    "total_assets": 18,
+    "total_assets": 13,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158834",
         "fa134970",
-        "fa104811",
-        "fa72738",
-        "fa72737"
+        "fa104811"
       ],
       "Emojis": [
         "fa158508",
@@ -3729,8 +3194,7 @@
       "Pins": [
         "fa157692",
         "fa157691",
-        "fa157690",
-        "fa72393"
+        "fa157690"
       ],
       "Sprays": [
         "fa104950"
@@ -3738,9 +3202,7 @@
       "UI": [
         "fa158430",
         "fa104798",
-        "fa104768",
-        "fa74942",
-        "fa72246"
+        "fa104768"
       ]
     }
   },
@@ -3750,28 +3212,34 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "lou",
-    "total_assets": 12,
+    "total_assets": 16,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167783",
         "fa150364",
         "fa135012",
         "fa95472",
-        "fa86289",
-        "fa80260"
+        "fa86289"
       ],
       "Emojis": [
         "fa135616"
       ],
       "Pins": [
-        "fa150082",
-        "fa80050"
+        "fa150082"
       ],
       "Sprays": [
         "fa162104",
         "fa134839",
-        "fa90612",
-        "fa79956"
+        "fa90612"
+      ],
+      "UI": [
+        "fa167122",
+        "fa166996",
+        "fa166982",
+        "fa166981",
+        "fa166980",
+        "fa166979"
       ]
     }
   },
@@ -3781,7 +3249,7 @@
     "class": "Controller",
     "color": "#fff11e",
     "preview_dir": "amber",
-    "total_assets": 35,
+    "total_assets": 21,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3797,21 +3265,10 @@
         "fa150131",
         "fa150130",
         "fa99934",
-        "fa91116",
-        "fa76445",
-        "fa72344",
-        "fa72343",
-        "fa72342",
-        "fa72341",
-        "fa72340",
-        "fa72339",
-        "fa72338",
-        "fa72337",
-        "fa72336"
+        "fa91116"
       ],
       "Sprays": [
-        "fa95558",
-        "fa72320"
+        "fa95558"
       ],
       "UI": [
         "fa162022",
@@ -3824,10 +3281,7 @@
         "fa150377",
         "fa150221",
         "fa150220",
-        "fa100068",
-        "fa76666",
-        "fa74901",
-        "fa72231"
+        "fa100068"
       ]
     }
   },
@@ -3837,13 +3291,11 @@
     "class": "Damage Dealer",
     "color": "#d850ff",
     "preview_dir": "colette",
-    "total_assets": 22,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa95461",
-        "fa80245",
-        "fa67825"
+        "fa95461"
       ],
       "Emojis": [
         "fa150292",
@@ -3852,11 +3304,7 @@
       "Pins": [
         "fa150135",
         "fa150134",
-        "fa150133",
-        "fa80011",
-        "fa77566",
-        "fa72394",
-        "fa67657"
+        "fa150133"
       ],
       "UI": [
         "fa150379",
@@ -3866,9 +3314,7 @@
         "fa150211",
         "fa150210",
         "fa95591",
-        "fa90906",
-        "fa80103",
-        "fa80102"
+        "fa90906"
       ]
     }
   },
@@ -3878,16 +3324,14 @@
     "class": "Damage Dealer",
     "color": "#fff11e",
     "preview_dir": "surge",
-    "total_assets": 50,
+    "total_assets": 34,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa150361",
         "fa135053",
         "fa95470",
-        "fa85972",
-        "fa72759",
-        "fa67841"
+        "fa85972"
       ],
       "Emojis": [
         "fa120855",
@@ -3912,20 +3356,10 @@
         "fa86568",
         "fa86567",
         "fa86566",
-        "fa86564",
-        "fa77531",
-        "fa77530",
-        "fa77529",
-        "fa76502",
-        "fa76493",
-        "fa76492",
-        "fa76491",
-        "fa72406",
-        "fa67650"
+        "fa86564"
       ],
       "Sprays": [
-        "fa104938",
-        "fa76548"
+        "fa104938"
       ],
       "UI": [
         "fa157610",
@@ -3935,11 +3369,7 @@
         "fa150169",
         "fa104740",
         "fa90953",
-        "fa86709",
-        "fa77470",
-        "fa76709",
-        "fa72226",
-        "fa67945"
+        "fa86709"
       ]
     }
   },
@@ -3949,7 +3379,7 @@
     "class": "Artillery",
     "color": "#fe5e72",
     "preview_dir": "sprout",
-    "total_assets": 32,
+    "total_assets": 30,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -3962,8 +3392,7 @@
         "fa158841",
         "fa158840",
         "fa158839",
-        "fa158838",
-        "fa67984"
+        "fa158838"
       ],
       "Emojis": [
         "fa162271",
@@ -3991,8 +3420,7 @@
         "fa158381"
       ],
       "UI": [
-        "fa158433",
-        "fa74925"
+        "fa158433"
       ]
     }
   },
@@ -4002,7 +3430,7 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "nani",
-    "total_assets": 25,
+    "total_assets": 17,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4017,15 +3445,10 @@
       "Pins": [
         "fa162065",
         "fa162064",
-        "fa162063",
-        "fa77538",
-        "fa76499",
-        "fa76487",
-        "fa74798"
+        "fa162063"
       ],
       "Sprays": [
-        "fa125711",
-        "fa76524"
+        "fa125711"
       ],
       "UI": [
         "fa150233",
@@ -4035,10 +3458,7 @@
         "fa150224",
         "fa150222",
         "fa150219",
-        "fa125649",
-        "fa77467",
-        "fa76695",
-        "fa74883"
+        "fa125649"
       ]
     }
   },
@@ -4048,16 +3468,16 @@
     "class": "Controller",
     "color": "#d850ff",
     "preview_dir": "gale",
-    "total_assets": 19,
+    "total_assets": 18,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167779",
         "fa134991",
         "fa125534",
         "fa125533",
         "fa125532",
-        "fa85953",
-        "fa75108"
+        "fa85953"
       ],
       "Emojis": [
         "fa125549",
@@ -4065,20 +3485,15 @@
         "fa125547",
         "fa120838"
       ],
-      "Pins": [
-        "fa74823",
-        "fa74782"
-      ],
-      "Sprays": [
-        "fa74750"
-      ],
       "UI": [
+        "fa166991",
+        "fa166978",
+        "fa166977",
+        "fa166976",
+        "fa166975",
         "fa125644",
         "fa90917",
-        "fa86662",
-        "fa75115",
-        "fa75093",
-        "fa74922"
+        "fa86662"
       ]
     }
   },
@@ -4088,12 +3503,11 @@
     "class": "Tank",
     "color": "#5ab3ff",
     "preview_dir": "jacky",
-    "total_assets": 15,
+    "total_assets": 10,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135000",
-        "fa72749"
+        "fa135000"
       ],
       "Emojis": [
         "fa150316",
@@ -4103,18 +3517,14 @@
         "fa150114",
         "fa150113",
         "fa150112",
-        "fa99906",
-        "fa74783",
-        "fa72398"
+        "fa99906"
       ],
       "Sprays": [
         "fa100116"
       ],
       "UI": [
         "fa150199",
-        "fa100089",
-        "fa74944",
-        "fa72250"
+        "fa100089"
       ]
     }
   },
@@ -4124,35 +3534,27 @@
     "class": "Support",
     "color": "#fe5e72",
     "preview_dir": "max",
-    "total_assets": 17,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135015",
-        "fa80262",
-        "fa66375"
+        "fa167194",
+        "fa135015"
       ],
       "Emojis": [
+        "fa167429",
         "fa99829"
       ],
       "Pins": [
+        "fa167633",
         "fa162058",
-        "fa80293",
-        "fa80054",
-        "fa74797",
-        "fa72433"
-      ],
-      "Sprays": [
-        "fa72316"
+        "fa80293"
       ],
       "UI": [
         "fa157618",
         "fa157617",
         "fa157616",
-        "fa157615",
-        "fa74932",
-        "fa74882",
-        "fa72273"
+        "fa157615"
       ]
     }
   },
@@ -4162,14 +3564,14 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "mrp",
-    "total_assets": 12,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167792",
         "fa162140",
         "fa135023",
-        "fa121471",
-        "fa66381"
+        "fa121471"
       ],
       "Emojis": [
         "fa120837"
@@ -4178,14 +3580,16 @@
         "fa162061",
         "fa162060",
         "fa162059",
-        "fa90516",
-        "fa76486"
+        "fa90516"
       ],
       "Sprays": [
         "fa90597"
       ],
       "UI": [
-        "fa76694"
+        "fa166990",
+        "fa166989",
+        "fa166988",
+        "fa166987"
       ]
     }
   },
@@ -4195,18 +3599,21 @@
     "class": "Controller",
     "color": "#d850ff",
     "preview_dir": "emz",
-    "total_assets": 22,
+    "total_assets": 18,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167005",
+        "fa167003",
         "fa134990",
         "fa104791",
         "fa104790",
         "fa104789",
-        "fa80291",
-        "fa75106"
+        "fa80291"
       ],
       "Emojis": [
+        "fa167403",
+        "fa167402",
         "fa125501",
         "fa125500",
         "fa125499",
@@ -4216,19 +3623,8 @@
         "fa104856"
       ],
       "Pins": [
-        "fa80033",
-        "fa74822",
-        "fa74796",
-        "fa74795",
-        "fa74780"
-      ],
-      "Sprays": [
-        "fa74748"
-      ],
-      "UI": [
-        "fa75113",
-        "fa74943",
-        "fa74918"
+        "fa167630",
+        "fa167629"
       ]
     }
   },
@@ -4241,13 +3637,15 @@
     "total_assets": 14,
     "skins": [],
     "asset_types": {
-      "Backgrounds": [
-        "fa67740"
-      ],
       "Brawlers": [
+        "fa167787",
+        "fa167786",
+        "fa167785",
+        "fa167193",
+        "fa166961",
+        "fa166958",
         "fa134961",
-        "fa90369",
-        "fa72725"
+        "fa90369"
       ],
       "Emojis": [
         "fa150291",
@@ -4255,17 +3653,13 @@
       ],
       "Pins": [
         "fa150132",
-        "fa90505",
-        "fa72385"
+        "fa90505"
       ],
       "Sprays": [
         "fa90587"
       ],
       "UI": [
-        "fa150378",
-        "fa74904",
-        "fa72278",
-        "fa67952"
+        "fa150378"
       ]
     }
   },
@@ -4275,13 +3669,11 @@
     "class": "Controller",
     "color": "#fff11e",
     "preview_dir": "sandy",
-    "total_assets": 27,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135046",
-        "fa72757",
-        "fa66384"
+        "fa135046"
       ],
       "Emojis": [
         "fa99851",
@@ -4295,25 +3687,14 @@
         "fa99843"
       ],
       "Pins": [
-        "fa99748",
-        "fa76490",
-        "fa76437",
-        "fa74805",
-        "fa74804",
-        "fa74788",
-        "fa72429",
-        "fa72404"
+        "fa99748"
       ],
       "Sprays": [
-        "fa100132",
-        "fa72318"
+        "fa100132"
       ],
       "UI": [
         "fa100045",
-        "fa90951",
-        "fa76706",
-        "fa74916",
-        "fa72248"
+        "fa90951"
       ]
     }
   },
@@ -4323,13 +3704,12 @@
     "class": "Damage Dealer",
     "color": "#5ab3ff",
     "preview_dir": "8bit",
-    "total_assets": 19,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa135704",
-        "fa134956",
-        "fa72724"
+        "fa134956"
       ],
       "Emojis": [
         "fa135592",
@@ -4338,13 +3718,10 @@
       ],
       "Pins": [
         "fa135795",
-        "fa99996",
-        "fa80003",
-        "fa72384"
+        "fa99996"
       ],
       "Sprays": [
-        "fa134808",
-        "fa79953"
+        "fa134808"
       ],
       "UI": [
         "fa157583",
@@ -4352,8 +3729,7 @@
         "fa157581",
         "fa157580",
         "fa135133",
-        "fa100066",
-        "fa72245"
+        "fa100066"
       ]
     }
   },
@@ -4363,19 +3739,31 @@
     "class": "Tank",
     "color": "#d850ff",
     "preview_dir": "bibi",
-    "total_assets": 40,
+    "total_assets": 48,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167228",
+        "fa167225",
+        "fa167224",
+        "fa167223",
+        "fa167220",
         "fa135705",
         "fa134964",
         "fa90302",
-        "fa85941",
-        "fa72726",
-        "fa67980",
-        "fa67819"
+        "fa85941"
       ],
       "Emojis": [
+        "fa167449",
+        "fa167447",
+        "fa167446",
+        "fa167445",
+        "fa167444",
+        "fa167443",
+        "fa167442",
+        "fa167441",
+        "fa167440",
+        "fa167439",
         "fa135591",
         "fa134794",
         "fa134793",
@@ -4383,6 +3771,15 @@
         "fa134791"
       ],
       "Pins": [
+        "fa167550",
+        "fa167549",
+        "fa167548",
+        "fa167546",
+        "fa167229",
+        "fa167227",
+        "fa167226",
+        "fa167222",
+        "fa167219",
         "fa135794",
         "fa91121",
         "fa91120",
@@ -4390,31 +3787,20 @@
         "fa90429",
         "fa90428",
         "fa90427",
-        "fa86521",
-        "fa72387",
-        "fa67722",
-        "fa67721",
-        "fa67720",
-        "fa67719",
-        "fa67718",
-        "fa67717",
-        "fa67716",
-        "fa67715",
-        "fa67668"
+        "fa86521"
+      ],
+      "Portraits": [
+        "fa166947"
       ],
       "Sprays": [
-        "fa72322",
-        "fa67758",
-        "fa67749"
+        "fa167140"
       ],
       "UI": [
+        "fa167523",
         "fa150198",
         "fa135134",
         "fa90895",
-        "fa86704",
-        "fa76668",
-        "fa72235",
-        "fa67920"
+        "fa86704"
       ]
     }
   },
@@ -4424,7 +3810,7 @@
     "class": "Damage Dealer",
     "color": "#5ab3ff",
     "preview_dir": "carl",
-    "total_assets": 27,
+    "total_assets": 26,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4433,8 +3819,7 @@
         "fa135730",
         "fa135729",
         "fa134971",
-        "fa104797",
-        "fa66364"
+        "fa104797"
       ],
       "Emojis": [
         "fa135640",
@@ -4472,15 +3857,13 @@
     "class": "Tank",
     "color": "#68fd58",
     "preview_dir": "rosa",
-    "total_assets": 16,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158837",
         "fa135037",
-        "fa95473",
-        "fa80273",
-        "fa66382"
+        "fa95473"
       ],
       "Emojis": [
         "fa158516"
@@ -4488,16 +3871,11 @@
       "Pins": [
         "fa157705",
         "fa157704",
-        "fa157703",
-        "fa80069",
-        "fa76489"
+        "fa157703"
       ],
       "UI": [
         "fa158432",
-        "fa86688",
-        "fa80124",
-        "fa76705",
-        "fa74886"
+        "fa86688"
       ]
     }
   },
@@ -4507,23 +3885,22 @@
     "class": "Assassin",
     "color": "#fff11e",
     "preview_dir": "leon",
-    "total_assets": 47,
+    "total_assets": 32,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167197",
         "fa135010",
         "fa121488",
         "fa121487",
         "fa121486",
         "fa121485",
         "fa104785",
-        "fa85962",
-        "fa67835",
-        "fa67834",
-        "fa67833",
-        "fa67626"
+        "fa85962"
       ],
       "Emojis": [
+        "fa167425",
+        "fa167423",
         "fa134937",
         "fa134936",
         "fa134935",
@@ -4541,35 +3918,19 @@
         "fa104865",
         "fa95726"
       ],
-      "LoadingScreens": [
-        "fa67621"
-      ],
       "Pins": [
-        "fa86601",
-        "fa76471",
-        "fa67685",
-        "fa67684",
-        "fa67682",
-        "fa67681",
-        "fa67680",
-        "fa67679",
-        "fa67678",
-        "fa67677",
-        "fa67676",
-        "fa67675"
+        "fa167632",
+        "fa86601"
       ],
       "Portraits": [
         "fa120662"
       ],
       "Sprays": [
-        "fa120908",
-        "fa67755"
+        "fa120908"
       ],
       "UI": [
         "fa121537",
-        "fa86671",
-        "fa76689",
-        "fa67936"
+        "fa86671"
       ]
     }
   },
@@ -4579,7 +3940,7 @@
     "class": "Artillery",
     "color": "#5ab3ff",
     "preview_dir": "tick",
-    "total_assets": 42,
+    "total_assets": 31,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4587,10 +3948,7 @@
         "fa158687",
         "fa135052",
         "fa104718",
-        "fa100194",
-        "fa72763",
-        "fa72762",
-        "fa72761"
+        "fa100194"
       ],
       "Emojis": [
         "fa158503",
@@ -4607,18 +3965,11 @@
       "Pins": [
         "fa157708",
         "fa99973",
-        "fa90529",
-        "fa77528",
-        "fa76494",
-        "fa72428",
-        "fa72360",
-        "fa72359",
-        "fa72358"
+        "fa90529"
       ],
       "Sprays": [
         "fa162079",
-        "fa104934",
-        "fa72319"
+        "fa104934"
       ],
       "UI": [
         "fa158421",
@@ -4631,8 +3982,7 @@
         "fa91090",
         "fa91089",
         "fa91088",
-        "fa91087",
-        "fa72230"
+        "fa91087"
       ]
     }
   },
@@ -4642,31 +3992,21 @@
     "class": "Controller",
     "color": "#fe5e72",
     "preview_dir": "gene",
-    "total_assets": 15,
+    "total_assets": 7,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa150365",
         "fa134995",
-        "fa85954",
-        "fa80282",
-        "fa72748"
+        "fa85954"
       ],
       "Pins": [
         "fa150081",
         "fa150080",
-        "fa150079",
-        "fa80034",
-        "fa72432",
-        "fa72397"
-      ],
-      "Sprays": [
-        "fa72315"
+        "fa150079"
       ],
       "UI": [
-        "fa150170",
-        "fa74941",
-        "fa72249"
+        "fa150170"
       ]
     }
   },
@@ -4676,7 +4016,7 @@
     "class": "Tank",
     "color": "#d850ff",
     "preview_dir": "frank",
-    "total_assets": 32,
+    "total_assets": 21,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4699,27 +4039,16 @@
         "fa91232",
         "fa90453",
         "fa90452",
-        "fa90451",
-        "fa76495",
-        "fa74819",
-        "fa74791",
-        "fa74781"
+        "fa90451"
       ],
       "Sprays": [
-        "fa134816",
-        "fa74749"
+        "fa134816"
       ],
       "UI": [
         "fa135143",
         "fa134989",
         "fa95597",
-        "fa90916",
-        "fa76686",
-        "fa76685",
-        "fa75114",
-        "fa75107",
-        "fa75092",
-        "fa72747"
+        "fa90916"
       ]
     }
   },
@@ -4729,36 +4058,30 @@
     "class": "Controller",
     "color": "#5ab3ff",
     "preview_dir": "penny",
-    "total_assets": 18,
+    "total_assets": 14,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167217",
         "fa135031",
         "fa121457",
         "fa104782",
         "fa85939",
-        "fa85938",
-        "fa72756"
+        "fa85938"
       ],
       "Emojis": [
+        "fa167428",
         "fa120840",
         "fa104883"
       ],
       "Pins": [
-        "fa86563",
-        "fa80006",
-        "fa72403"
-      ],
-      "Sprays": [
-        "fa79952"
+        "fa167636",
+        "fa86563"
       ],
       "UI": [
         "fa121541",
         "fa104752",
-        "fa86684",
-        "fa74933",
-        "fa74907",
-        "fa72251"
+        "fa86684"
       ]
     }
   },
@@ -4768,7 +4091,7 @@
     "class": "Tank",
     "color": "#5ab3ff",
     "preview_dir": "darryl",
-    "total_assets": 18,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4783,21 +4106,12 @@
       ],
       "Pins": [
         "fa162047",
-        "fa99862",
-        "fa80004",
-        "fa77564",
-        "fa76496",
-        "fa76433"
-      ],
-      "Sprays": [
-        "fa79954"
+        "fa99862"
       ],
       "UI": [
         "fa100053",
         "fa90912",
-        "fa90911",
-        "fa76700",
-        "fa74906"
+        "fa90911"
       ]
     }
   },
@@ -4807,14 +4121,13 @@
     "class": "Damage Dealer",
     "color": "#fe5e72",
     "preview_dir": "tara",
-    "total_assets": 20,
+    "total_assets": 11,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158773",
         "fa135050",
-        "fa95487",
-        "fa72760"
+        "fa95487"
       ],
       "Emojis": [
         "fa158501",
@@ -4822,23 +4135,13 @@
         "fa95698"
       ],
       "Pins": [
-        "fa157678",
-        "fa76497",
-        "fa74773",
-        "fa72407"
-      ],
-      "Sprays": [
-        "fa76549"
+        "fa157678"
       ],
       "UI": [
         "fa158741",
         "fa158419",
         "fa95566",
-        "fa86699",
-        "fa77471",
-        "fa74948",
-        "fa74891",
-        "fa72234"
+        "fa86699"
       ]
     }
   },
@@ -4852,17 +4155,17 @@
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa135030",
-        "fa66385"
+        "fa167188",
+        "fa135030"
       ],
       "Emojis": [
+        "fa167416",
         "fa120893",
         "fa120839"
       ],
       "Pins": [
-        "fa90470",
-        "fa77536",
-        "fa76488"
+        "fa167635",
+        "fa90470"
       ],
       "Sprays": [
         "fa120912"
@@ -4878,7 +4181,7 @@
     "class": "Marksman",
     "color": "#d850ff",
     "preview_dir": "piper",
-    "total_assets": 39,
+    "total_assets": 28,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -4910,25 +4213,12 @@
         "fa95642",
         "fa95641"
       ],
-      "Pins": [
-        "fa74824",
-        "fa74785",
-        "fa67783",
-        "fa67656"
-      ],
       "Sprays": [
-        "fa120917",
-        "fa74751",
-        "fa74742"
+        "fa120917"
       ],
       "UI": [
         "fa121507",
-        "fa95605",
-        "fa75116",
-        "fa75094",
-        "fa74945",
-        "fa74920",
-        "fa67938"
+        "fa95605"
       ]
     }
   },
@@ -4938,15 +4228,16 @@
     "class": "Controller",
     "color": "#d850ff",
     "preview_dir": "bo",
-    "total_assets": 117,
+    "total_assets": 86,
     "skins": [],
     "asset_types": {
       "Backgrounds": [
-        "fa96613",
-        "fa76423",
-        "fa76422"
+        "fa96613"
       ],
       "Brawlers": [
+        "fa167218",
+        "fa167212",
+        "fa167210",
         "fa162135",
         "fa162031",
         "fa158738",
@@ -4971,12 +4262,11 @@
         "fa119517",
         "fa119516",
         "fa90506",
-        "fa85942",
-        "fa77491",
-        "fa77489",
-        "fa77477"
+        "fa85942"
       ],
       "Emojis": [
+        "fa167477",
+        "fa167464",
         "fa162231",
         "fa158745",
         "fa158691",
@@ -4998,9 +4288,6 @@
         "fa99767",
         "fa95724"
       ],
-      "LoadingScreens": [
-        "fa76387"
-      ],
       "Pins": [
         "fa134877",
         "fa134875",
@@ -5012,35 +4299,11 @@
         "fa134864",
         "fa99928",
         "fa99926",
-        "fa86520",
-        "fa80002",
-        "fa80001",
-        "fa80000",
-        "fa79999",
-        "fa79998",
-        "fa79997",
-        "fa76452",
-        "fa76451",
-        "fa76450",
-        "fa76449",
-        "fa76448",
-        "fa76447",
-        "fa76432",
-        "fa76431",
-        "fa74814",
-        "fa74812",
-        "fa74811",
-        "fa72444",
-        "fa72382",
-        "fa72381",
-        "fa72380",
-        "fa72379",
-        "fa72378",
-        "fa72377",
-        "fa72376",
-        "fa72375"
+        "fa86520"
       ],
       "Sprays": [
+        "fa167179",
+        "fa167178",
         "fa158559",
         "fa158558",
         "fa150150",
@@ -5050,10 +4313,11 @@
         "fa125721",
         "fa120899",
         "fa100104",
-        "fa90588",
-        "fa72323"
+        "fa90588"
       ],
       "UI": [
+        "fa167136",
+        "fa167133",
         "fa162032",
         "fa158744",
         "fa158700",
@@ -5063,14 +4327,7 @@
         "fa105548",
         "fa105541",
         "fa100301",
-        "fa100253",
-        "fa77487",
-        "fa77483",
-        "fa74949",
-        "fa74896",
-        "fa72283",
-        "fa72280",
-        "fa72223"
+        "fa100253"
       ]
     }
   },
@@ -5080,10 +4337,11 @@
     "class": "Support",
     "color": "#68fd58",
     "preview_dir": "poco",
-    "total_assets": 41,
+    "total_assets": 35,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167007",
         "fa135035",
         "fa104734",
         "fa104733",
@@ -5094,6 +4352,7 @@
         "fa85970"
       ],
       "Emojis": [
+        "fa167406",
         "fa104892",
         "fa104890",
         "fa104888",
@@ -5107,17 +4366,15 @@
         "fa95610"
       ],
       "Pins": [
+        "fa167640",
+        "fa167639",
+        "fa167638",
         "fa99972",
-        "fa86562",
-        "fa77533",
-        "fa76500",
-        "fa76444"
+        "fa86562"
       ],
       "Sprays": [
         "fa104939",
-        "fa104936",
-        "fa76526",
-        "fa76525"
+        "fa104936"
       ],
       "UI": [
         "fa161982",
@@ -5126,13 +4383,7 @@
         "fa161979",
         "fa104760",
         "fa104754",
-        "fa86685",
-        "fa77468",
-        "fa76701",
-        "fa74947",
-        "fa74946",
-        "fa74934",
-        "fa74884"
+        "fa86685"
       ]
     }
   },
@@ -5142,7 +4393,7 @@
     "class": "Assassin",
     "color": "#fff11e",
     "preview_dir": "crow",
-    "total_assets": 61,
+    "total_assets": 46,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -5190,33 +4441,18 @@
         "fa134919",
         "fa134917",
         "fa134915",
-        "fa134912",
-        "fa77565",
-        "fa76455",
-        "fa67694",
-        "fa67693",
-        "fa67692",
-        "fa67691",
-        "fa67690",
-        "fa67688",
-        "fa67687",
-        "fa67686"
+        "fa134912"
       ],
       "Portraits": [
         "fa134801"
       ],
       "Sprays": [
-        "fa134813",
-        "fa76519",
-        "fa67751"
+        "fa134813"
       ],
       "UI": [
         "fa135146",
         "fa104772",
-        "fa104762",
-        "fa76675",
-        "fa74873",
-        "fa67929"
+        "fa104762"
       ]
     }
   },
@@ -5226,25 +4462,16 @@
     "class": "Assassin",
     "color": "#fe5e72",
     "preview_dir": "mortis",
-    "total_assets": 57,
+    "total_assets": 22,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167204",
         "fa135110",
-        "fa135027",
-        "fa80270",
-        "fa80269",
-        "fa80268",
-        "fa80267",
-        "fa80266",
-        "fa80265",
-        "fa72755",
-        "fa66380",
-        "fa66378",
-        "fa66377",
-        "fa66372"
+        "fa135027"
       ],
       "Emojis": [
+        "fa167427",
         "fa125509",
         "fa125508",
         "fa125507",
@@ -5256,45 +4483,19 @@
         "fa95693"
       ],
       "Pins": [
+        "fa167634",
         "fa99824",
         "fa99821",
-        "fa99819",
-        "fa80065",
-        "fa80064",
-        "fa80063",
-        "fa80062",
-        "fa80061",
-        "fa80060",
-        "fa80059",
-        "fa80058",
-        "fa80057",
-        "fa80056",
-        "fa80055",
-        "fa77541",
-        "fa77540",
-        "fa77539",
-        "fa76498",
-        "fa76485",
-        "fa76484",
-        "fa76483",
-        "fa74771",
-        "fa66379"
+        "fa99819"
       ],
       "Sprays": [
-        "fa100105",
-        "fa79955",
-        "fa76523"
+        "fa100105"
       ],
       "UI": [
         "fa158404",
         "fa100065",
         "fa100064",
-        "fa100062",
-        "fa80120",
-        "fa77472",
-        "fa76693",
-        "fa76692",
-        "fa74938"
+        "fa100062"
       ]
     }
   },
@@ -5304,38 +4505,21 @@
     "class": "Tank",
     "color": "#68fd58",
     "preview_dir": "elprimo",
-    "total_assets": 22,
+    "total_assets": 7,
     "skins": [],
     "asset_types": {
       "Brawlers": [
-        "fa104792",
-        "fa67831",
-        "fa66369"
+        "fa104792"
       ],
       "Pins": [
-        "fa150116",
-        "fa77560",
-        "fa77559",
-        "fa76464",
-        "fa74877",
-        "fa67671"
-      ],
-      "Sprays": [
-        "fa76521",
-        "fa67761"
+        "fa150116"
       ],
       "UI": [
         "fa161998",
         "fa161978",
         "fa161977",
         "fa161976",
-        "fa161975",
-        "fa76677",
-        "fa74910",
-        "fa74879",
-        "fa74878",
-        "fa74876",
-        "fa67932"
+        "fa161975"
       ]
     }
   },
@@ -5345,15 +4529,14 @@
     "class": "Artillery",
     "color": "#5ab3ff",
     "preview_dir": "dynamike",
-    "total_assets": 39,
+    "total_assets": 27,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa134984",
         "fa95465",
         "fa85951",
-        "fa85950",
-        "fa67818"
+        "fa85950"
       ],
       "Emojis": [
         "fa99811",
@@ -5374,30 +4557,19 @@
         "fa99982",
         "fa99981",
         "fa99980",
-        "fa86527",
-        "fa77561",
-        "fa74794",
-        "fa74793",
-        "fa74769",
-        "fa74768",
-        "fa67646"
+        "fa86527"
       ],
       "Portraits": [
         "fa99532"
       ],
       "Sprays": [
         "fa100130",
-        "fa90584",
-        "fa74741"
+        "fa90584"
       ],
       "UI": [
         "fa100081",
         "fa100055",
-        "fa100054",
-        "fa74930",
-        "fa74875",
-        "fa74874",
-        "fa67930"
+        "fa100054"
       ]
     }
   },
@@ -5407,7 +4579,7 @@
     "class": "Damage Dealer",
     "color": "#68fd58",
     "preview_dir": "nita",
-    "total_assets": 45,
+    "total_assets": 35,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -5420,8 +4592,7 @@
         "fa121459",
         "fa121458",
         "fa85969",
-        "fa85968",
-        "fa72734"
+        "fa85968"
       ],
       "Emojis": [
         "fa135647",
@@ -5444,26 +4615,17 @@
       "Pins": [
         "fa135798",
         "fa86553",
-        "fa86552",
-        "fa72430",
-        "fa72402",
-        "fa72357"
+        "fa86552"
       ],
       "Sprays": [
         "fa134820",
-        "fa120909",
-        "fa72326",
-        "fa72317"
+        "fa120909"
       ],
       "UI": [
         "fa121522",
         "fa95567",
         "fa90938",
-        "fa90937",
-        "fa74903",
-        "fa72733",
-        "fa72252",
-        "fa72222"
+        "fa90937"
       ]
     }
   },
@@ -5473,19 +4635,19 @@
     "class": "Controller",
     "color": "#5ab3ff",
     "preview_dir": "jessie",
-    "total_assets": 36,
+    "total_assets": 26,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167184",
         "fa135007",
         "fa121481",
         "fa121480",
         "fa121479",
-        "fa85957",
-        "fa67832",
-        "fa66373"
+        "fa85957"
       ],
       "Emojis": [
+        "fa167412",
         "fa120875",
         "fa120874",
         "fa120873",
@@ -5501,26 +4663,16 @@
         "fa95677"
       ],
       "Pins": [
-        "fa86532",
-        "fa80035",
-        "fa77555",
-        "fa76469",
-        "fa76440",
-        "fa67662"
+        "fa167631",
+        "fa86532"
       ],
       "Sprays": [
-        "fa120904",
-        "fa67753"
+        "fa120904"
       ],
       "UI": [
         "fa121504",
         "fa100090",
-        "fa90925",
-        "fa80112",
-        "fa80111",
-        "fa74931",
-        "fa74881",
-        "fa67935"
+        "fa90925"
       ]
     }
   },
@@ -5530,30 +4682,25 @@
     "class": "Artillery",
     "color": "#68fd58",
     "preview_dir": "barley",
-    "total_assets": 12,
+    "total_assets": 9,
     "skins": [],
     "asset_types": {
+      "Backgrounds": [
+        "fa166953"
+      ],
       "Brawlers": [
+        "fa167008",
         "fa134960",
-        "fa104800",
-        "fa75104"
+        "fa104800"
       ],
       "Emojis": [
+        "fa167397",
         "fa104826",
         "fa99764"
       ],
-      "Pins": [
-        "fa74821",
-        "fa74775"
-      ],
-      "Sprays": [
-        "fa74747"
-      ],
       "UI": [
         "fa135135",
-        "fa104781",
-        "fa75090",
-        "fa74924"
+        "fa104781"
       ]
     }
   },
@@ -5563,17 +4710,14 @@
     "class": "Damage Dealer",
     "color": "#fff11e",
     "preview_dir": "spike",
-    "total_assets": 36,
+    "total_assets": 26,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa162136",
         "fa135111",
         "fa135045",
-        "fa104726",
-        "fa67839",
-        "fa66386",
-        "fa66356"
+        "fa104726"
       ],
       "Emojis": [
         "fa150295",
@@ -5586,16 +4730,10 @@
       "Pins": [
         "fa150161",
         "fa150160",
-        "fa150159",
-        "fa80009",
-        "fa76505",
-        "fa67665",
-        "fa67664"
-      ],
-      "Sprays": [
-        "fa67754"
+        "fa150159"
       ],
       "UI": [
+        "fa167519",
         "fa150382",
         "fa150228",
         "fa150223",
@@ -5607,10 +4745,7 @@
         "fa95568",
         "fa86692",
         "fa86691",
-        "fa86690",
-        "fa74909",
-        "fa67943",
-        "fa67942"
+        "fa86690"
       ]
     }
   },
@@ -5620,7 +4755,7 @@
     "class": "Damage Dealer",
     "color": "#5ab3ff",
     "preview_dir": "rico",
-    "total_assets": 360,
+    "total_assets": 322,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -5628,8 +4763,7 @@
         "fa125490",
         "fa125489",
         "fa125488",
-        "fa104717",
-        "fa75109"
+        "fa104717"
       ],
       "Emojis": [
         "fa125582",
@@ -5643,33 +4777,52 @@
       "Pins": [
         "fa91262",
         "fa90532",
-        "fa90472",
-        "fa80068",
-        "fa80067",
-        "fa77532",
-        "fa74825",
-        "fa74803",
-        "fa74802",
-        "fa74801",
-        "fa74800",
-        "fa74799",
-        "fa74772",
-        "fa74766",
-        "fa74765",
-        "fa74764",
-        "fa74763",
-        "fa74762",
-        "fa74761",
-        "fa74760",
-        "fa74759"
+        "fa90472"
       ],
       "Sprays": [
         "fa104937",
-        "fa90606",
-        "fa74752",
-        "fa74743"
+        "fa90606"
       ],
       "UI": [
+        "fa167537",
+        "fa167536",
+        "fa167535",
+        "fa167534",
+        "fa167533",
+        "fa167532",
+        "fa167531",
+        "fa167530",
+        "fa167529",
+        "fa167528",
+        "fa167527",
+        "fa167526",
+        "fa167525",
+        "fa167524",
+        "fa167522",
+        "fa167521",
+        "fa167520",
+        "fa167518",
+        "fa167517",
+        "fa167516",
+        "fa167515",
+        "fa167514",
+        "fa167513",
+        "fa167512",
+        "fa167511",
+        "fa167510",
+        "fa167509",
+        "fa167508",
+        "fa167507",
+        "fa167506",
+        "fa167505",
+        "fa167504",
+        "fa167503",
+        "fa167502",
+        "fa167501",
+        "fa167500",
+        "fa167499",
+        "fa167498",
+        "fa167496",
         "fa162124",
         "fa162123",
         "fa162122",
@@ -5937,63 +5090,7 @@
         "fa86651",
         "fa86650",
         "fa86649",
-        "fa86646",
-        "fa80125",
-        "fa80123",
-        "fa80122",
-        "fa80119",
-        "fa80118",
-        "fa80116",
-        "fa80113",
-        "fa80110",
-        "fa80109",
-        "fa80107",
-        "fa80105",
-        "fa80104",
-        "fa80101",
-        "fa80100",
-        "fa80099",
-        "fa80098",
-        "fa80097",
-        "fa80096",
-        "fa80095",
-        "fa80094",
-        "fa80093",
-        "fa80092",
-        "fa80091",
-        "fa80090",
-        "fa80089",
-        "fa80088",
-        "fa80087",
-        "fa80086",
-        "fa76710",
-        "fa76708",
-        "fa76704",
-        "fa76703",
-        "fa76702",
-        "fa76699",
-        "fa76698",
-        "fa76697",
-        "fa76696",
-        "fa76691",
-        "fa76688",
-        "fa76683",
-        "fa76682",
-        "fa76681",
-        "fa76680",
-        "fa76679",
-        "fa76678",
-        "fa76670",
-        "fa76669",
-        "fa75110",
-        "fa75095",
-        "fa75091",
-        "fa74923",
-        "fa74911",
-        "fa74905",
-        "fa74895",
-        "fa74885",
-        "fa65601"
+        "fa86646"
       ]
     }
   },
@@ -6003,7 +5100,7 @@
     "class": "Marksman",
     "color": "#68fd58",
     "preview_dir": "brock",
-    "total_assets": 85,
+    "total_assets": 42,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -6014,19 +5111,7 @@
         "fa158563",
         "fa158562",
         "fa134967",
-        "fa125531",
-        "fa77575",
-        "fa77574",
-        "fa72768",
-        "fa72767",
-        "fa72766",
-        "fa72731",
-        "fa72730",
-        "fa72728",
-        "fa72727",
-        "fa67823",
-        "fa66362",
-        "fa66361"
+        "fa125531"
       ],
       "Emojis": [
         "fa158529",
@@ -6053,38 +5138,14 @@
         "fa157681",
         "fa157680",
         "fa157679",
-        "fa90430",
-        "fa74834",
-        "fa74833",
-        "fa74832",
-        "fa74831",
-        "fa74830",
-        "fa74829",
-        "fa74828",
-        "fa74827",
-        "fa74826",
-        "fa72729",
-        "fa72431",
-        "fa72391",
-        "fa72390",
-        "fa72389",
-        "fa72388",
-        "fa72374",
-        "fa72373",
-        "fa72372",
-        "fa72371",
-        "fa72370",
-        "fa72254",
-        "fa67651"
+        "fa90430"
       ],
       "Portraits": [
-        "fa158380",
-        "fa75085"
+        "fa158380"
       ],
       "Sprays": [
         "fa158585",
-        "fa125708",
-        "fa72314"
+        "fa125708"
       ],
       "UI": [
         "fa158740",
@@ -6094,14 +5155,7 @@
         "fa157620",
         "fa157619",
         "fa125648",
-        "fa90899",
-        "fa72257",
-        "fa72256",
-        "fa72255",
-        "fa72253",
-        "fa72227",
-        "fa67923",
-        "fa66360"
+        "fa90899"
       ]
     }
   },
@@ -6111,10 +5165,11 @@
     "class": "Tank",
     "color": "#68fd58",
     "preview_dir": "bull",
-    "total_assets": 34,
+    "total_assets": 33,
     "skins": [],
     "asset_types": {
       "Brawlers": [
+        "fa167002",
         "fa134968",
         "fa134898",
         "fa134895",
@@ -6124,6 +5179,7 @@
         "fa95469"
       ],
       "Emojis": [
+        "fa167401",
         "fa134886",
         "fa134885",
         "fa134884",
@@ -6135,6 +5191,9 @@
         "fa95703"
       ],
       "Pins": [
+        "fa167553",
+        "fa167552",
+        "fa167551",
         "fa134899",
         "fa134897",
         "fa134896",
@@ -6145,18 +5204,10 @@
         "fa134887",
         "fa100001",
         "fa90432",
-        "fa90431",
-        "fa74790",
-        "fa74778",
-        "fa74777"
+        "fa90431"
       ],
       "Sprays": [
-        "fa100106",
-        "fa74740"
-      ],
-      "UI": [
-        "fa74914",
-        "fa74900"
+        "fa100106"
       ]
     }
   },
@@ -6166,7 +5217,7 @@
     "class": "Damage Dealer",
     "color": "#68fd58",
     "preview_dir": "colt",
-    "total_assets": 45,
+    "total_assets": 26,
     "skins": [],
     "asset_types": {
       "Brawlers": [
@@ -6176,11 +5227,7 @@
         "fa91223",
         "fa85946",
         "fa85945",
-        "fa80290",
-        "fa67828",
-        "fa67827",
-        "fa67826",
-        "fa66365"
+        "fa80290"
       ],
       "Emojis": [
         "fa135641",
@@ -6200,31 +5247,14 @@
         "fa90439",
         "fa90438",
         "fa90437",
-        "fa86528",
-        "fa80012",
-        "fa72395",
-        "fa67707",
-        "fa67705",
-        "fa67704",
-        "fa67703",
-        "fa67700",
-        "fa67699",
-        "fa67698",
-        "fa67697",
-        "fa67696",
-        "fa67695"
+        "fa86528"
       ],
       "Portraits": [
         "fa90358",
         "fa90356"
       ],
       "Sprays": [
-        "fa90583",
-        "fa67748"
-      ],
-      "UI": [
-        "fa74937",
-        "fa67927"
+        "fa90583"
       ]
     }
   },
@@ -6234,17 +5264,13 @@
     "class": "Damage Dealer",
     "color": "#b9eaff",
     "preview_dir": "shelly",
-    "total_assets": 27,
+    "total_assets": 13,
     "skins": [],
     "asset_types": {
       "Brawlers": [
         "fa158772",
         "fa135734",
-        "fa135043",
-        "fa67838",
-        "fa67837",
-        "fa67836",
-        "fa66366"
+        "fa135043"
       ],
       "Emojis": [
         "fa158500",
@@ -6256,23 +5282,13 @@
       ],
       "Pins": [
         "fa157677",
-        "fa90481",
-        "fa74808",
-        "fa74807",
-        "fa74806",
-        "fa67655",
-        "fa67649",
-        "fa67648"
+        "fa90481"
       ],
       "Portraits": [
         "fa104697"
       ],
       "UI": [
-        "fa158418",
-        "fa76707",
-        "fa74936",
-        "fa74913",
-        "fa67941"
+        "fa158418"
       ]
     }
   }

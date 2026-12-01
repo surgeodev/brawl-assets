@@ -1,27 +1,17 @@
 # Gene
 Rarity: Mythic | Class: Controller
-Total assets: 15
+Total assets: 7
 
 
-## Brawlers (5)
+## Brawlers (3)
   - Gene@4x
-  - gene_angel_gene_001
-  - gene_dark_samurai_gene_304
   - gene_jungle_gene_001
   - gene_strikers
 
-## Pins (6)
-  - gene_angel_gene_pin
-  - gene_dark _samurai_pin
-  - gene_hypercharge_pin
+## Pins (3)
   - gene_keeper_gene_happy_348
   - gene_score_stopper_gene_happy_348
   - gene_super_ball_gene_happy_348
 
-## Sprays (1)
-  - spray_gene_overcharge
-
-## UI (3)
+## UI (1)
   - player_icon_gene_strikers
-  - profile_icon_gene_dark_samurai
-  - profile_icon_gene_evil

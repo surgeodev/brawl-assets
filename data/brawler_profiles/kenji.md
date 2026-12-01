@@ -1,11 +1,9 @@
 # Kenji
 Rarity: Legendary | Class: Assassin
-Total assets: 58
+Total assets: 36
 
 
-## Brawlers (17)
-  - Kenji-Lose
-  - Kenji-Win
+## Brawlers (13)
   - Kenji@4x
   - KenjiHC_Skin
   - KenjiHC_Skin
@@ -14,23 +12,15 @@ Total assets: 58
   - _0018_kenji_kizu_kenji_001
   - kenji
   - kenji_aodaisho_kenji_001
-    ... +7 more
+  - kenji_hebi_kenji_001
+  - kenji_mamushi_kenji_001
+    ... +3 more
 
-## Portraits (1)
-  - kenji_portrait
-
-## Pins (16)
-  - _0017_kenji_fruit_samurai_kenji_happy_358
-  - _0018_kenji_default_happy_360
-  - kenji_GG_pin
-  - kenji_angry_pin
-  - kenji_clap_pin
-  - kenji_facepalm_pin
+## Pins (4)
   - kenji_grizzled_kenji_happy_351
-  - kenji_happy_pin
-  - kenji_phew_pin
-  - kenji_pin
-    ... +6 more
+  - kenji_starrforce_pin
+  - kenji_starrforce_purple_pin
+  - kenji_starrforce_red_pin
 
 ## Emojis (13)
   - emoji_kenji_feudaljapan
@@ -45,16 +35,12 @@ Total assets: 58
   - emoji_kenji_feudaljapan_special
     ... +3 more
 
-## Sprays (3)
-  - spray_kenji
+## Sprays (2)
   - spray_kenji_feudaljapan
   - spray_overcharge_kenji
 
-## UI (7)
+## UI (4)
   - icon_game_mode_oni_kenji
-  - kenji_starpower_1
-  - kenji_starpower_2
-  - player_icon_kenji
   - player_icon_kenji_feudaljapan
   - player_icon_kenji_starrforce
   - player_icon_kenji_windstock

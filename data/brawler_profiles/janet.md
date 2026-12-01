@@ -1,6 +1,6 @@
 # Janet
 Rarity: Mythic | Class: Marksman
-Total assets: 18
+Total assets: 17
 
 
 ## Brawlers (5)
@@ -24,9 +24,8 @@ Total assets: 18
 ## Sprays (1)
   - spray_janet_mha
 
-## UI (5)
+## UI (4)
   - player_icon_hypercharge_janet
   - player_icon_janet_mha
   - player_icon_janet_street
   - player_icon_janet_superheroes
-  - profile_icon_janet_valkyrie

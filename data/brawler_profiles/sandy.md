@@ -1,22 +1,13 @@
 # Sandy
 Rarity: Legendary | Class: Controller
-Total assets: 27
+Total assets: 14
 
 
-## Brawlers (3)
-  - Sandy Sleep Awake Meme
+## Brawlers (1)
   - Sandy@4x
-  - sandy_nightmare_sandy_718
 
-## Pins (8)
+## Pins (1)
   - _0003_sandy_hypnos_sandy_happy_662
-  - event_sandy_sb_pin
-  - sandy_glowing_jellyfish_pin
-  - sandy_hypercharge_pin
-  - sandy_jellyfish_pin
-  - sandy_lantern_pin
-  - sandy_neon_jellyfish_pin
-  - sandy_nightmare_pin
 
 ## Emojis (9)
   - emoji_sandy_greek
@@ -29,13 +20,9 @@ Total assets: 27
   - emoji_sandy_greek_special
   - emoji_sandy_greek_thanks
 
-## Sprays (2)
+## Sprays (1)
   - spray_sandy_darkgreek
-  - spray_sandy_hypercharge
 
-## UI (5)
+## UI (2)
   - player_icon_sandy_darkgreek
-  - player_icon_sandy_deepsea
   - player_icon_sandy_lantern
-  - profile_icon_sandy_jellyfish
-  - profile_icon_sandy_nightmare

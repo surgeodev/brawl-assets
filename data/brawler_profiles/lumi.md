@@ -1,6 +1,6 @@
 # Lumi
 Rarity: Mythic | Class: Damage Dealer
-Total assets: 30
+Total assets: 31
 
 
 ## Brawlers (8)
@@ -16,8 +16,9 @@ Total assets: 30
 ## Portraits (1)
   - lumi_portrait
 
-## Pins (12)
+## Pins (13)
   - _0009_lumi_persephone_lumi_happy_334
+  - bibi_luminous_bibi_happy_478
   - lumi_angry_pin
   - lumi_clap_pin
   - lumi_dark_knight_lumi_happy_572
@@ -26,8 +27,7 @@ Total assets: 30
   - lumi_happy_pin
   - lumi_phew_pin
   - lumi_pin
-  - lumi_sad_pin
-    ... +2 more
+    ... +3 more
 
 ## Emojis (5)
   - emoji_lumi_greek

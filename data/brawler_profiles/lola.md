@@ -1,12 +1,10 @@
 # Lola
 Rarity: Epic | Class: Damage Dealer
-Total assets: 11
+Total assets: 8
 
 
-## Brawlers (5)
-  - Lola Calculating Meme
+## Brawlers (3)
   - Lola@4x
-  - lola_high_flyer_lola_001
   - lola_loopy_lola_001
   - lola_moon
 
@@ -20,6 +18,5 @@ Total assets: 11
 ## Sprays (1)
   - spray_hypercharge_lola@2x
 
-## UI (2)
-  - player_icon_lola_lavish
+## UI (1)
   - player_icon_lola_toy

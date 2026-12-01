@@ -1,6 +1,6 @@
 # Sam
 Rarity: Epic | Class: Assassin
-Total assets: 16
+Total assets: 14
 
 
 ## Brawlers (4)
@@ -22,9 +22,7 @@ Total assets: 16
   - spray_hypercharge_sam@2x
   - spray_sam_steampunk
 
-## UI (5)
+## UI (3)
   - icon_game_mode_samurai_smash
   - icon_samurai_smash_group
   - icon_samuraismash_big
-  - profile_icon_sam_caesar
-  - profile_icon_sam_yeti
